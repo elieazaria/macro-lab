@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T16:56:00.713075+00:00",
+  "generated_at": "2026-12-19T20:12:18.802966+00:00",
   "meta": {
-    "total_articles_7j": 723,
-    "articles_today": 18,
-    "alerts_critiques": 220,
+    "total_articles_7j": 733,
+    "articles_today": 14,
+    "alerts_critiques": 222,
     "score_moyen": 4.99,
     "seuil_alerte": 5.0,
     "themes": {
-      "War/Conflict": 62,
+      "War/Conflict": 63,
       "Central Bank": 36,
       "Inflation": 22,
       "Fed Emergency": 15,
@@ -83,6 +83,20 @@
       "is_alert": true
     },
     {
+      "id": "d0e19ae0a2c0a513",
+      "title": "The Tug of War Between A.I. and Interest Rates",
+      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-18T10:02:40+00:00",
+      "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
+      "raw_score": 49.106,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 15.0,
+      "is_alert": true
+    },
+    {
       "id": "fa764ed28de940a5",
       "title": "Russian central bank warns of rate hikes as drone attacks drive up prices",
       "url": "https://www.investing.com/news/economy-news/russian-central-bank-warns-of-rate-hikes-as-drone-attacks-drive-up-prices-5095167",
@@ -99,20 +113,6 @@
       "is_alert": true
     },
     {
-      "id": "d0e19ae0a2c0a513",
-      "title": "The Tug of War Between A.I. and Interest Rates",
-      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-18T10:02:40+00:00",
-      "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
-      "raw_score": 49.106,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 14.99,
-      "is_alert": true
-    },
-    {
       "id": "07629185aadd66f3",
       "title": "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
       "url": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
@@ -124,7 +124,7 @@
         "Fed Emergency",
         "Central Bank"
       ],
-      "score": 14.12,
+      "score": 14.18,
       "is_alert": true
     },
     {
@@ -138,7 +138,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 14.0,
+      "score": 14.05,
       "is_alert": true
     },
     {
@@ -153,7 +153,7 @@
         "War/Conflict",
         "Sanctions"
       ],
-      "score": 13.85,
+      "score": 13.91,
       "is_alert": true
     },
     {
@@ -168,7 +168,7 @@
         "War/Conflict",
         "Oil/Energy"
       ],
-      "score": 13.81,
+      "score": 13.87,
       "is_alert": true
     },
     {
@@ -182,7 +182,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 13.14,
+      "score": 13.19,
       "is_alert": true
     },
     {
@@ -197,7 +197,7 @@
         "Fed Emergency",
         "Inflation"
       ],
-      "score": 13.05,
+      "score": 13.11,
       "is_alert": true
     },
     {
@@ -211,7 +211,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 12.92,
+      "score": 12.97,
       "is_alert": true
     },
     {
@@ -226,7 +226,7 @@
         "War/Conflict",
         "Sanctions"
       ],
-      "score": 12.53,
+      "score": 12.58,
       "is_alert": true
     },
     {
@@ -238,7 +238,7 @@
       "summary": "",
       "raw_score": 36.991,
       "themes": [],
-      "score": 12.17,
+      "score": 12.22,
       "is_alert": true
     },
     {
@@ -253,7 +253,7 @@
         "Fed Emergency",
         "Inflation"
       ],
-      "score": 12.15,
+      "score": 12.2,
       "is_alert": true
     },
     {
@@ -267,7 +267,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 11.71,
+      "score": 11.75,
       "is_alert": true
     },
     {
@@ -282,7 +282,7 @@
         "Inflation",
         "Central Bank"
       ],
-      "score": 11.56,
+      "score": 11.61,
       "is_alert": true
     },
     {
@@ -297,7 +297,7 @@
         "Inflation",
         "Central Bank"
       ],
-      "score": 11.54,
+      "score": 11.59,
       "is_alert": true
     },
     {
@@ -312,7 +312,7 @@
         "Inflation",
         "Central Bank"
       ],
-      "score": 11.53,
+      "score": 11.58,
       "is_alert": true
     },
     {
@@ -326,7 +326,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 11.42,
+      "score": 11.46,
       "is_alert": true
     },
     {
@@ -340,7 +340,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 11.4,
+      "score": 11.45,
       "is_alert": true
     },
     {
@@ -355,7 +355,7 @@
         "War/Conflict",
         "Oil/Energy"
       ],
-      "score": 11.4,
+      "score": 11.44,
       "is_alert": true
     },
     {
@@ -369,7 +369,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 11.05,
+      "score": 11.1,
       "is_alert": true
     },
     {
@@ -384,7 +384,7 @@
         "Central Bank",
         "Default"
       ],
-      "score": 10.98,
+      "score": 11.02,
       "is_alert": true
     },
     {
@@ -398,7 +398,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 10.87,
+      "score": 10.92,
       "is_alert": true
     },
     {
@@ -410,7 +410,7 @@
       "summary": "",
       "raw_score": 30.864,
       "themes": [],
-      "score": 10.75,
+      "score": 10.79,
       "is_alert": true
     },
     {
@@ -424,7 +424,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.56,
+      "score": 10.6,
       "is_alert": true
     },
     {
@@ -438,7 +438,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 10.56,
+      "score": 10.6,
       "is_alert": true
     },
     {
@@ -452,7 +452,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.56,
+      "score": 10.6,
       "is_alert": true
     },
     {
@@ -466,7 +466,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 10.56,
+      "score": 10.6,
       "is_alert": true
     },
     {
@@ -480,7 +480,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 10.55,
+      "score": 10.59,
       "is_alert": true
     },
     {
@@ -494,7 +494,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.49,
+      "score": 10.53,
       "is_alert": true
     },
     {
@@ -508,7 +508,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.41,
+      "score": 10.45,
       "is_alert": true
     },
     {
@@ -523,7 +523,7 @@
         "War/Conflict",
         "Geo Shock"
       ],
-      "score": 10.38,
+      "score": 10.42,
       "is_alert": true
     },
     {
@@ -537,7 +537,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.37,
+      "score": 10.41,
       "is_alert": true
     },
     {
@@ -551,7 +551,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.36,
+      "score": 10.4,
       "is_alert": true
     },
     {
@@ -566,7 +566,7 @@
         "Sanctions",
         "Central Bank"
       ],
-      "score": 10.31,
+      "score": 10.35,
       "is_alert": true
     },
     {
@@ -580,7 +580,7 @@
       "themes": [
         "Market Crash"
       ],
-      "score": 10.3,
+      "score": 10.34,
       "is_alert": true
     },
     {
@@ -594,7 +594,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 10.28,
+      "score": 10.32,
       "is_alert": true
     },
     {
@@ -608,7 +608,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 10.27,
+      "score": 10.31,
       "is_alert": true
     },
     {
@@ -622,21 +622,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.06,
-      "is_alert": true
-    },
-    {
-      "id": "ae531c51c5a6a9fb",
-      "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
-      "url": "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-13T10:23:51+00:00",
-      "summary": "",
-      "raw_score": 27.62,
-      "themes": [
-        "Fed Emergency"
-      ],
-      "score": 10.0,
+      "score": 10.09,
       "is_alert": true
     },
     {
@@ -650,7 +636,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 10.0,
+      "score": 10.04,
+      "is_alert": true
+    },
+    {
+      "id": "ae531c51c5a6a9fb",
+      "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+      "url": "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-13T10:23:51+00:00",
+      "summary": "",
+      "raw_score": 27.62,
+      "themes": [
+        "Fed Emergency"
+      ],
+      "score": 10.03,
       "is_alert": true
     },
     {
@@ -662,7 +662,7 @@
       "summary": "",
       "raw_score": 27.16,
       "themes": [],
-      "score": 9.89,
+      "score": 9.93,
       "is_alert": true
     },
     {
@@ -676,7 +676,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 9.69,
+      "score": 9.73,
       "is_alert": true
     },
     {
@@ -688,7 +688,7 @@
       "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
       "raw_score": 26.233,
       "themes": [],
-      "score": 9.67,
+      "score": 9.71,
       "is_alert": true
     },
     {
@@ -702,7 +702,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 9.56,
+      "score": 9.6,
       "is_alert": true
     },
     {
@@ -716,7 +716,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 9.5,
+      "score": 9.53,
       "is_alert": true
     },
     {
@@ -730,7 +730,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.44,
+      "score": 9.47,
       "is_alert": true
     },
     {
@@ -744,7 +744,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.43,
+      "score": 9.47,
       "is_alert": true
     },
     {
@@ -758,7 +758,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.42,
+      "score": 9.46,
       "is_alert": true
     },
     {
@@ -772,7 +772,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.42,
+      "score": 9.45,
       "is_alert": true
     },
     {
@@ -786,7 +786,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 9.4,
+      "score": 9.44,
       "is_alert": true
     },
     {
@@ -800,7 +800,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 9.39,
+      "score": 9.43,
       "is_alert": true
     },
     {
@@ -815,7 +815,7 @@
         "Inflation",
         "Oil/Energy"
       ],
-      "score": 9.39,
+      "score": 9.43,
       "is_alert": true
     },
     {
@@ -829,7 +829,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 9.21,
+      "score": 9.24,
       "is_alert": true
     },
     {
@@ -843,7 +843,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.14,
+      "score": 9.17,
       "is_alert": true
     },
     {
@@ -857,7 +857,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.12,
+      "score": 9.15,
       "is_alert": true
     },
     {
@@ -871,7 +871,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.12,
+      "score": 9.15,
       "is_alert": true
     },
     {
@@ -885,7 +885,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 9.08,
+      "score": 9.11,
       "is_alert": true
     },
     {
@@ -899,7 +899,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.95,
+      "score": 8.98,
       "is_alert": true
     },
     {
@@ -913,7 +913,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 8.93,
+      "score": 8.97,
       "is_alert": true
     },
     {
@@ -927,63 +927,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.88,
-      "is_alert": true
-    },
-    {
-      "id": "88e3ff21f0dd93fb",
-      "title": "Citi’s names preferred software picks after AI summit",
-      "url": "https://www.investing.com/news/stock-market-news/citis-names-preferred-software-picks-after-ai-summit-5093244",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-17T17:45:30+00:00",
-      "summary": "",
-      "raw_score": 22.772,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.87,
-      "is_alert": true
-    },
-    {
-      "id": "8bdfaa01945cbb5d",
-      "title": "Guidewire Software CEO sells $722,848 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
-      "source": "Investing.com News",
-      "published_at": "2026-12-18T01:45:55+00:00",
-      "summary": "",
-      "raw_score": 22.772,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.87,
-      "is_alert": true
-    },
-    {
-      "id": "2ea1b6d0b0f9e233",
-      "title": "Guidewire Software president sells $516,282 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
-      "source": "Investing.com News",
-      "published_at": "2026-12-18T01:45:54+00:00",
-      "summary": "",
-      "raw_score": 22.772,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.87,
-      "is_alert": true
-    },
-    {
-      "id": "a62f75e3228a4543",
-      "title": "Guidewire Software officer sells over $276,000 in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
-      "source": "Investing.com News",
-      "published_at": "2026-12-19T05:01:09+00:00",
-      "summary": "",
-      "raw_score": 22.772,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.87,
+      "score": 8.91,
       "is_alert": true
     },
     {
@@ -997,35 +941,49 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.86,
+      "score": 8.9,
       "is_alert": true
     },
     {
-      "id": "b51027c13f15abcd",
-      "title": "Lisnard blows open French presidential race with war on bureaucracy",
-      "url": "https://www.investing.com/news/economy-news/lisnard-blows-open-french-presidential-race-with-war-on-bureaucracy-5087079",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-15T12:12:56+00:00",
+      "id": "88e3ff21f0dd93fb",
+      "title": "Citi’s names preferred software picks after AI summit",
+      "url": "https://www.investing.com/news/stock-market-news/citis-names-preferred-software-picks-after-ai-summit-5093244",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-17T17:45:30+00:00",
       "summary": "",
-      "raw_score": 22.716,
+      "raw_score": 22.772,
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.86,
+      "score": 8.9,
       "is_alert": true
     },
     {
-      "id": "11185af298274e12",
-      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-      "source": "NYT World",
-      "published_at": "2026-12-17T17:33:46+00:00",
-      "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-      "raw_score": 22.733,
+      "id": "8bdfaa01945cbb5d",
+      "title": "Guidewire Software CEO sells $722,848 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
+      "source": "Investing.com News",
+      "published_at": "2026-12-18T01:45:55+00:00",
+      "summary": "",
+      "raw_score": 22.772,
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.86,
+      "score": 8.9,
+      "is_alert": true
+    },
+    {
+      "id": "2ea1b6d0b0f9e233",
+      "title": "Guidewire Software president sells $516,282 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
+      "source": "Investing.com News",
+      "published_at": "2026-12-18T01:45:54+00:00",
+      "summary": "",
+      "raw_score": 22.772,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.9,
       "is_alert": true
     },
     {
@@ -1039,7 +997,49 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.86,
+      "score": 8.9,
+      "is_alert": true
+    },
+    {
+      "id": "a62f75e3228a4543",
+      "title": "Guidewire Software officer sells over $276,000 in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T05:01:09+00:00",
+      "summary": "",
+      "raw_score": 22.772,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.9,
+      "is_alert": true
+    },
+    {
+      "id": "b51027c13f15abcd",
+      "title": "Lisnard blows open French presidential race with war on bureaucracy",
+      "url": "https://www.investing.com/news/economy-news/lisnard-blows-open-french-presidential-race-with-war-on-bureaucracy-5087079",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-15T12:12:56+00:00",
+      "summary": "",
+      "raw_score": 22.716,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.89,
+      "is_alert": true
+    },
+    {
+      "id": "11185af298274e12",
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+      "source": "NYT World",
+      "published_at": "2026-12-17T17:33:46+00:00",
+      "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+      "raw_score": 22.733,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.89,
       "is_alert": true
     },
     {
@@ -1053,7 +1053,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.86,
+      "score": 8.89,
       "is_alert": true
     },
     {
@@ -1067,7 +1067,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.85,
+      "score": 8.88,
       "is_alert": true
     },
     {
@@ -1081,35 +1081,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.85,
-      "is_alert": true
-    },
-    {
-      "id": "374d59d55160e24f",
-      "title": "AGCO grants special $15 million equity award to CEO Eric Hansotia",
-      "url": "https://www.investing.com/news/sec-filings/agco-grants-special-15-million-equity-award-to-ceo-eric-hansotia-93CH-5093807",
-      "source": "Investing.com News",
-      "published_at": "2026-12-17T22:22:23+00:00",
-      "summary": "",
-      "raw_score": 22.688,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.85,
-      "is_alert": true
-    },
-    {
-      "id": "c6e071a9440f8f1d",
-      "title": "Analysis-Housing slump compounds chemical makers’ woes as war-driven costs squeeze profits",
-      "url": "https://www.investing.com/news/economy-news/analysishousing-slump-compounds-chemical-makers-woes-as-wardriven-costs-squeeze-profits-5093173",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-17T22:06:29+00:00",
-      "summary": "",
-      "raw_score": 22.688,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.85,
+      "score": 8.88,
       "is_alert": true
     },
     {
@@ -1123,21 +1095,35 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.84,
+      "score": 8.88,
       "is_alert": true
     },
     {
-      "id": "680f74e1e5ef0663",
-      "title": "Earnings call transcript: Forward Industries posts Q4 profit as SOL strategy lifts 2026",
-      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-forward-industries-posts-q4-profit-as-sol-strategy-lifts-2026-93CH-5093825",
+      "id": "374d59d55160e24f",
+      "title": "AGCO grants special $15 million equity award to CEO Eric Hansotia",
+      "url": "https://www.investing.com/news/sec-filings/agco-grants-special-15-million-equity-award-to-ceo-eric-hansotia-93CH-5093807",
       "source": "Investing.com News",
-      "published_at": "2026-12-17T22:33:27+00:00",
+      "published_at": "2026-12-17T22:22:23+00:00",
       "summary": "",
-      "raw_score": 22.632,
+      "raw_score": 22.688,
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.84,
+      "score": 8.88,
+      "is_alert": true
+    },
+    {
+      "id": "c6e071a9440f8f1d",
+      "title": "Analysis-Housing slump compounds chemical makers’ woes as war-driven costs squeeze profits",
+      "url": "https://www.investing.com/news/economy-news/analysishousing-slump-compounds-chemical-makers-woes-as-wardriven-costs-squeeze-profits-5093173",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-17T22:06:29+00:00",
+      "summary": "",
+      "raw_score": 22.688,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.88,
       "is_alert": true
     },
     {
@@ -1151,7 +1137,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.84,
+      "score": 8.88,
+      "is_alert": true
+    },
+    {
+      "id": "680f74e1e5ef0663",
+      "title": "Earnings call transcript: Forward Industries posts Q4 profit as SOL strategy lifts 2026",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-forward-industries-posts-q4-profit-as-sol-strategy-lifts-2026-93CH-5093825",
+      "source": "Investing.com News",
+      "published_at": "2026-12-17T22:33:27+00:00",
+      "summary": "",
+      "raw_score": 22.632,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.87,
       "is_alert": true
     },
     {
@@ -1165,7 +1165,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.84,
+      "score": 8.87,
       "is_alert": true
     },
     {
@@ -1179,7 +1179,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.83,
+      "score": 8.86,
       "is_alert": true
     },
     {
@@ -1193,7 +1193,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.77,
+      "score": 8.8,
       "is_alert": true
     },
     {
@@ -1207,7 +1207,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.73,
+      "score": 8.76,
       "is_alert": true
     },
     {
@@ -1221,7 +1221,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.71,
+      "score": 8.74,
       "is_alert": true
     },
     {
@@ -1235,35 +1235,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.69,
-      "is_alert": true
-    },
-    {
-      "id": "6ea648c54b2fc6a9",
-      "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
-      "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
-      "source": "NYT World",
-      "published_at": "2026-12-17T12:18:30+00:00",
-      "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.",
-      "raw_score": 21.957,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.68,
-      "is_alert": true
-    },
-    {
-      "id": "87c0c3a7900322f7",
-      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-      "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-15T03:32:34+00:00",
-      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
-      "raw_score": 21.905,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.67,
+      "score": 8.72,
       "is_alert": true
     },
     {
@@ -1277,7 +1249,35 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.67,
+      "score": 8.71,
+      "is_alert": true
+    },
+    {
+      "id": "6ea648c54b2fc6a9",
+      "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+      "source": "NYT World",
+      "published_at": "2026-12-17T12:18:30+00:00",
+      "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.",
+      "raw_score": 21.957,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.71,
+      "is_alert": true
+    },
+    {
+      "id": "87c0c3a7900322f7",
+      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-15T03:32:34+00:00",
+      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+      "raw_score": 21.905,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 8.7,
       "is_alert": true
     },
     {
@@ -1291,7 +1291,7 @@
       "themes": [
         "Sanctions"
       ],
-      "score": 8.57,
+      "score": 8.6,
       "is_alert": true
     },
     {
@@ -1305,7 +1305,7 @@
       "themes": [
         "Sanctions"
       ],
-      "score": 8.56,
+      "score": 8.59,
       "is_alert": true
     },
     {
@@ -1319,7 +1319,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 8.55,
+      "score": 8.58,
       "is_alert": true
     },
     {
@@ -1331,7 +1331,7 @@
       "summary": "",
       "raw_score": 21.014,
       "themes": [],
-      "score": 8.46,
+      "score": 8.49,
       "is_alert": true
     },
     {
@@ -1343,7 +1343,7 @@
       "summary": "",
       "raw_score": 20.936,
       "themes": [],
-      "score": 8.44,
+      "score": 8.47,
       "is_alert": true
     },
     {
@@ -1358,7 +1358,7 @@
         "Sanctions",
         "Geo Shock"
       ],
-      "score": 8.4,
+      "score": 8.43,
       "is_alert": true
     },
     {
@@ -1370,7 +1370,7 @@
       "summary": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
       "raw_score": 20.265,
       "themes": [],
-      "score": 8.29,
+      "score": 8.32,
       "is_alert": true
     },
     {
@@ -1384,7 +1384,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 8.28,
+      "score": 8.31,
       "is_alert": true
     },
     {
@@ -1398,7 +1398,7 @@
       "themes": [
         "Default"
       ],
-      "score": 8.28,
+      "score": 8.31,
       "is_alert": true
     },
     {
@@ -1412,7 +1412,7 @@
       "themes": [
         "Market Crash"
       ],
-      "score": 8.0,
+      "score": 8.02,
       "is_alert": true
     },
     {
@@ -1424,7 +1424,7 @@
       "summary": "",
       "raw_score": 18.45,
       "themes": [],
-      "score": 7.87,
+      "score": 7.89,
       "is_alert": true
     },
     {
@@ -1438,7 +1438,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.8,
+      "score": 7.82,
       "is_alert": true
     },
     {
@@ -1452,7 +1452,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.75,
+      "score": 7.78,
       "is_alert": true
     },
     {
@@ -1466,7 +1466,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.72,
+      "score": 7.75,
       "is_alert": true
     },
     {
@@ -1480,7 +1480,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.71,
+      "score": 7.74,
       "is_alert": true
     },
     {
@@ -1494,7 +1494,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.71,
+      "score": 7.74,
       "is_alert": true
     },
     {
@@ -1508,7 +1508,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 7.71,
+      "score": 7.74,
       "is_alert": true
     },
     {
@@ -1522,7 +1522,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.7,
+      "score": 7.73,
       "is_alert": true
     },
     {
@@ -1536,7 +1536,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.7,
+      "score": 7.73,
       "is_alert": true
     },
     {
@@ -1550,7 +1550,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.69,
+      "score": 7.72,
       "is_alert": true
     },
     {
@@ -1564,7 +1564,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 7.69,
+      "score": 7.72,
       "is_alert": true
     },
     {
@@ -1578,7 +1578,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.68,
+      "score": 7.7,
       "is_alert": true
     },
     {
@@ -1590,6 +1590,34 @@
       "summary": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
       "raw_score": 16.647,
       "themes": [],
+      "score": 7.47,
+      "is_alert": true
+    },
+    {
+      "id": "6d1ed8acd6686faf",
+      "title": "Saudi crude oil production drops in November, OPEC report says",
+      "url": "https://www.investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-14T14:03:48+00:00",
+      "summary": "",
+      "raw_score": 16.543,
+      "themes": [
+        "Oil/Energy"
+      ],
+      "score": 7.45,
+      "is_alert": true
+    },
+    {
+      "id": "43d47a855bdaf9d3",
+      "title": "TSX opens slightly higher amid mixed commodity trading, better-than-expected CPI",
+      "url": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-14T15:00:09+00:00",
+      "summary": "",
+      "raw_score": 16.543,
+      "themes": [
+        "Inflation"
+      ],
       "score": 7.45,
       "is_alert": true
     },
@@ -1604,91 +1632,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.43,
-      "is_alert": true
-    },
-    {
-      "id": "6d1ed8acd6686faf",
-      "title": "Saudi crude oil production drops in November, OPEC report says",
-      "url": "https://www.investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-14T14:03:48+00:00",
-      "summary": "",
-      "raw_score": 16.543,
-      "themes": [
-        "Oil/Energy"
-      ],
-      "score": 7.42,
-      "is_alert": true
-    },
-    {
-      "id": "43d47a855bdaf9d3",
-      "title": "TSX opens slightly higher amid mixed commodity trading, better-than-expected CPI",
-      "url": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-14T15:00:09+00:00",
-      "summary": "",
-      "raw_score": 16.543,
-      "themes": [
-        "Inflation"
-      ],
-      "score": 7.42,
-      "is_alert": true
-    },
-    {
-      "id": "f32509b70e228f9f",
-      "title": "German bunds pause after longest rally since 2015 ahead of ECB",
-      "url": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-15T09:45:08+00:00",
-      "summary": "",
-      "raw_score": 16.523,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.42,
-      "is_alert": true
-    },
-    {
-      "id": "e382a95f1b45f07c",
-      "title": "Are central banks about to turn net gold sellers? UBS answers",
-      "url": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-16T12:35:58+00:00",
-      "summary": "",
-      "raw_score": 16.523,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.42,
-      "is_alert": true
-    },
-    {
-      "id": "a5a1f5b2ed1d0bc3",
-      "title": "ECB to hike rates again as investors look ahead to 2027",
-      "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-16T23:12:21+00:00",
-      "summary": "",
-      "raw_score": 16.523,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.42,
-      "is_alert": true
-    },
-    {
-      "id": "571b31a39961b9a1",
-      "title": "SunRice H1 FY27 slides: crop and conflict drag profit down 51%",
-      "url": "https://www.investing.com/news/company-news/sunrice-h1-fy27-slides-crop-and-conflict-drag-profit-down-51-93CH-5091640",
-      "source": "Investing.com News",
-      "published_at": "2026-12-17T05:12:04+00:00",
-      "summary": "",
-      "raw_score": 16.523,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 7.42,
+      "score": 7.45,
       "is_alert": true
     },
     {
@@ -1702,21 +1646,63 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.42,
+      "score": 7.45,
       "is_alert": true
     },
     {
-      "id": "f19b9764fbbaa87a",
-      "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
-      "url": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777",
+      "id": "f32509b70e228f9f",
+      "title": "German bunds pause after longest rally since 2015 ahead of ECB",
+      "url": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
       "source": "Investing.com Forex",
-      "published_at": "2026-12-14T19:32:33+00:00",
+      "published_at": "2026-12-15T09:45:08+00:00",
       "summary": "",
-      "raw_score": 16.482,
+      "raw_score": 16.523,
       "themes": [
-        "Inflation"
+        "Central Bank"
       ],
-      "score": 7.41,
+      "score": 7.44,
+      "is_alert": true
+    },
+    {
+      "id": "e382a95f1b45f07c",
+      "title": "Are central banks about to turn net gold sellers? UBS answers",
+      "url": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-16T12:35:58+00:00",
+      "summary": "",
+      "raw_score": 16.523,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.44,
+      "is_alert": true
+    },
+    {
+      "id": "a5a1f5b2ed1d0bc3",
+      "title": "ECB to hike rates again as investors look ahead to 2027",
+      "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-16T23:12:21+00:00",
+      "summary": "",
+      "raw_score": 16.523,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.44,
+      "is_alert": true
+    },
+    {
+      "id": "571b31a39961b9a1",
+      "title": "SunRice H1 FY27 slides: crop and conflict drag profit down 51%",
+      "url": "https://www.investing.com/news/company-news/sunrice-h1-fy27-slides-crop-and-conflict-drag-profit-down-51-93CH-5091640",
+      "source": "Investing.com News",
+      "published_at": "2026-12-17T05:12:04+00:00",
+      "summary": "",
+      "raw_score": 16.523,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 7.44,
       "is_alert": true
     },
     {
@@ -1730,7 +1716,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.41,
+      "score": 7.44,
+      "is_alert": true
+    },
+    {
+      "id": "f19b9764fbbaa87a",
+      "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+      "url": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-14T19:32:33+00:00",
+      "summary": "",
+      "raw_score": 16.482,
+      "themes": [
+        "Inflation"
+      ],
+      "score": 7.43,
       "is_alert": true
     },
     {
@@ -1744,19 +1744,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.4,
-      "is_alert": true
-    },
-    {
-      "id": "c6f8132fcfb67a11",
-      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
-      "url": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-18T00:47:02+00:00",
-      "summary": "",
-      "raw_score": 16.089,
-      "themes": [],
-      "score": 7.32,
+      "score": 7.43,
       "is_alert": true
     },
     {
@@ -1768,7 +1756,19 @@
       "summary": "",
       "raw_score": 16.069,
       "themes": [],
-      "score": 7.31,
+      "score": 7.34,
+      "is_alert": true
+    },
+    {
+      "id": "c6f8132fcfb67a11",
+      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+      "url": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-18T00:47:02+00:00",
+      "summary": "",
+      "raw_score": 16.089,
+      "themes": [],
+      "score": 7.34,
       "is_alert": true
     },
     {
@@ -1780,7 +1780,7 @@
       "summary": "",
       "raw_score": 16.069,
       "themes": [],
-      "score": 7.31,
+      "score": 7.34,
       "is_alert": true
     },
     {
@@ -1792,7 +1792,7 @@
       "summary": "",
       "raw_score": 16.03,
       "themes": [],
-      "score": 7.3,
+      "score": 7.33,
       "is_alert": true
     },
     {
@@ -1806,7 +1806,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.29,
+      "score": 7.31,
       "is_alert": true
     },
     {
@@ -1818,7 +1818,7 @@
       "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
       "raw_score": 15.329,
       "themes": [],
-      "score": 7.14,
+      "score": 7.16,
       "is_alert": true
     },
     {
@@ -1832,119 +1832,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "b51607d91e446b7f",
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-15T20:30:34+00:00",
-      "summary": "",
-      "raw_score": 15.271,
-      "themes": [
-        "Oil/Energy"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "5a4d6eae31ac8156",
-      "title": "Bank of England set to raise rates even as slowdown signs gather",
-      "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-even-as-slowdown-signs-gather-5091335",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-17T00:06:59+00:00",
-      "summary": "",
-      "raw_score": 15.271,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "d2b33e0b942e72c4",
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-17T04:00:20+00:00",
-      "summary": "",
-      "raw_score": 15.271,
-      "themes": [
-        "Oil/Energy"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "ff05bbafde837c10",
-      "title": "Bank of England holds rates steady at 4% in narrow vote",
-      "url": "https://www.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5092308",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-17T12:35:35+00:00",
-      "summary": "",
-      "raw_score": 15.29,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "382deacdfe3dd9f3",
-      "title": "Bank of England surprises with decision to leave rates on hold",
-      "url": "https://www.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-5092407",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-17T12:30:44+00:00",
-      "summary": "",
-      "raw_score": 15.29,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "a0b3a288ed293c7b",
-      "title": "QUOTES-Bank of England policymakers set out views after December rates decision",
-      "url": "https://www.investing.com/news/economy-news/quotesbank-of-england-policymakers-set-out-views-after-december-rates-decision-5092341",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-17T12:12:32+00:00",
-      "summary": "",
-      "raw_score": 15.29,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "baca96067f2722f9",
-      "title": "London’s FTSE 100 extends gains after Bank of England hold rates steady",
-      "url": "https://www.investing.com/news/stock-market-news/londons-ftse-100-attempts-rebound-from-3week-lows-ahead-of-boe--verdict-5091807",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-17T12:33:31+00:00",
-      "summary": "",
-      "raw_score": 15.271,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
-      "is_alert": true
-    },
-    {
-      "id": "caab66458562ec20",
-      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
-      "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-      "source": "Investing.com News",
-      "published_at": "2026-12-18T01:48:21+00:00",
-      "summary": "",
-      "raw_score": 15.29,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.13,
+      "score": 7.15,
       "is_alert": true
     },
     {
@@ -1958,7 +1846,49 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 7.12,
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "b51607d91e446b7f",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-15T20:30:34+00:00",
+      "summary": "",
+      "raw_score": 15.271,
+      "themes": [
+        "Oil/Energy"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "5a4d6eae31ac8156",
+      "title": "Bank of England set to raise rates even as slowdown signs gather",
+      "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-even-as-slowdown-signs-gather-5091335",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-17T00:06:59+00:00",
+      "summary": "",
+      "raw_score": 15.271,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "d2b33e0b942e72c4",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-17T04:00:20+00:00",
+      "summary": "",
+      "raw_score": 15.271,
+      "themes": [
+        "Oil/Energy"
+      ],
+      "score": 7.15,
       "is_alert": true
     },
     {
@@ -1972,7 +1902,77 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.12,
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "ff05bbafde837c10",
+      "title": "Bank of England holds rates steady at 4% in narrow vote",
+      "url": "https://www.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5092308",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-17T12:35:35+00:00",
+      "summary": "",
+      "raw_score": 15.29,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "382deacdfe3dd9f3",
+      "title": "Bank of England surprises with decision to leave rates on hold",
+      "url": "https://www.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-5092407",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-17T12:30:44+00:00",
+      "summary": "",
+      "raw_score": 15.29,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "a0b3a288ed293c7b",
+      "title": "QUOTES-Bank of England policymakers set out views after December rates decision",
+      "url": "https://www.investing.com/news/economy-news/quotesbank-of-england-policymakers-set-out-views-after-december-rates-decision-5092341",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-17T12:12:32+00:00",
+      "summary": "",
+      "raw_score": 15.29,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "baca96067f2722f9",
+      "title": "London’s FTSE 100 extends gains after Bank of England hold rates steady",
+      "url": "https://www.investing.com/news/stock-market-news/londons-ftse-100-attempts-rebound-from-3week-lows-ahead-of-boe--verdict-5091807",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-17T12:33:31+00:00",
+      "summary": "",
+      "raw_score": 15.271,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
+      "is_alert": true
+    },
+    {
+      "id": "caab66458562ec20",
+      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
+      "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+      "source": "Investing.com News",
+      "published_at": "2026-12-18T01:48:21+00:00",
+      "summary": "",
+      "raw_score": 15.29,
+      "themes": [
+        "Central Bank"
+      ],
+      "score": 7.15,
       "is_alert": true
     },
     {
@@ -1986,7 +1986,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 7.12,
+      "score": 7.15,
       "is_alert": true
     },
     {
@@ -2000,7 +2000,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.04,
+      "score": 7.06,
       "is_alert": true
     },
     {
@@ -2014,67 +2014,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 7.04,
-      "is_alert": true
-    },
-    {
-      "id": "e6048a0d725ebf0b",
-      "title": "Canada nearing tariff reduction deal with U.S., Carney says",
-      "url": "https://www.investing.com/news/economy-news/canada-nearing-tariff-reduction-deal-with-us-carney-says-5096051",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-19T01:47:16+00:00",
-      "summary": "",
-      "raw_score": 13.597,
-      "themes": [],
-      "score": 6.74,
-      "is_alert": true
-    },
-    {
-      "id": "ae318ef24bb4c2d2",
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-      "url": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-13T01:18:15+00:00",
-      "summary": "",
-      "raw_score": 13.564,
-      "themes": [],
-      "score": 6.73,
-      "is_alert": true
-    },
-    {
-      "id": "d5fc8a493744d9f3",
-      "title": "Vietnam to scrap tariffs on US industrial goods under trade deal",
-      "url": "https://www.investing.com/news/economy-news/vietnam-to-scrap-tariffs-on-us-industrial-goods-under-trade-deal-5084006",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-13T15:30:08+00:00",
-      "summary": "",
-      "raw_score": 13.564,
-      "themes": [],
-      "score": 6.73,
-      "is_alert": true
-    },
-    {
-      "id": "4f88b38c443a65f2",
-      "title": "Vietnam’s leader courts Trump to try to head off steep tariffs.",
-      "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
-      "source": "NYT World",
-      "published_at": "2026-12-14T15:06:47+00:00",
-      "summary": "",
-      "raw_score": 13.564,
-      "themes": [],
-      "score": 6.73,
-      "is_alert": true
-    },
-    {
-      "id": "aa4de0858fa9b625",
-      "title": "US, Colombia tie up trade deal easing tariffs on key exports",
-      "url": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
-      "source": "Investing.com News",
-      "published_at": "2026-12-16T23:36:24+00:00",
-      "summary": "",
-      "raw_score": 13.564,
-      "themes": [],
-      "score": 6.73,
+      "score": 7.06,
       "is_alert": true
     },
     {
@@ -2086,7 +2026,67 @@
       "summary": "",
       "raw_score": 13.58,
       "themes": [],
-      "score": 6.73,
+      "score": 6.76,
+      "is_alert": true
+    },
+    {
+      "id": "e6048a0d725ebf0b",
+      "title": "Canada nearing tariff reduction deal with U.S., Carney says",
+      "url": "https://www.investing.com/news/economy-news/canada-nearing-tariff-reduction-deal-with-us-carney-says-5096051",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-19T01:47:16+00:00",
+      "summary": "",
+      "raw_score": 13.597,
+      "themes": [],
+      "score": 6.76,
+      "is_alert": true
+    },
+    {
+      "id": "ae318ef24bb4c2d2",
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "url": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-13T01:18:15+00:00",
+      "summary": "",
+      "raw_score": 13.564,
+      "themes": [],
+      "score": 6.75,
+      "is_alert": true
+    },
+    {
+      "id": "d5fc8a493744d9f3",
+      "title": "Vietnam to scrap tariffs on US industrial goods under trade deal",
+      "url": "https://www.investing.com/news/economy-news/vietnam-to-scrap-tariffs-on-us-industrial-goods-under-trade-deal-5084006",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-13T15:30:08+00:00",
+      "summary": "",
+      "raw_score": 13.564,
+      "themes": [],
+      "score": 6.75,
+      "is_alert": true
+    },
+    {
+      "id": "4f88b38c443a65f2",
+      "title": "Vietnam’s leader courts Trump to try to head off steep tariffs.",
+      "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
+      "source": "NYT World",
+      "published_at": "2026-12-14T15:06:47+00:00",
+      "summary": "",
+      "raw_score": 13.564,
+      "themes": [],
+      "score": 6.75,
+      "is_alert": true
+    },
+    {
+      "id": "aa4de0858fa9b625",
+      "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+      "url": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
+      "source": "Investing.com News",
+      "published_at": "2026-12-16T23:36:24+00:00",
+      "summary": "",
+      "raw_score": 13.564,
+      "themes": [],
+      "score": 6.75,
       "is_alert": true
     },
     {
@@ -2101,7 +2101,7 @@
         "War/Conflict",
         "Sanctions"
       ],
-      "score": 6.7,
+      "score": 6.72,
       "is_alert": true
     },
     {
@@ -2113,7 +2113,7 @@
       "summary": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
       "raw_score": 13.205,
       "themes": [],
-      "score": 6.65,
+      "score": 6.67,
       "is_alert": true
     },
     {
@@ -2125,7 +2125,7 @@
       "summary": "",
       "raw_score": 12.392,
       "themes": [],
-      "score": 6.46,
+      "score": 6.48,
       "is_alert": true
     },
     {
@@ -2137,7 +2137,7 @@
       "summary": "",
       "raw_score": 12.346,
       "themes": [],
-      "score": 6.45,
+      "score": 6.47,
       "is_alert": true
     },
     {
@@ -2149,7 +2149,7 @@
       "summary": "",
       "raw_score": 12.361,
       "themes": [],
-      "score": 6.45,
+      "score": 6.47,
       "is_alert": true
     },
     {
@@ -2161,7 +2161,7 @@
       "summary": "",
       "raw_score": 12.3,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2173,7 +2173,7 @@
       "summary": "",
       "raw_score": 12.33,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2185,7 +2185,7 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2197,7 +2197,7 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2209,7 +2209,7 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2221,7 +2221,7 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2233,7 +2233,7 @@
       "summary": "",
       "raw_score": 12.33,
       "themes": [],
-      "score": 6.44,
+      "score": 6.46,
       "is_alert": true
     },
     {
@@ -2245,7 +2245,7 @@
       "summary": "",
       "raw_score": 12.27,
       "themes": [],
-      "score": 6.43,
+      "score": 6.45,
       "is_alert": true
     },
     {
@@ -2257,7 +2257,7 @@
       "summary": "",
       "raw_score": 12.27,
       "themes": [],
-      "score": 6.43,
+      "score": 6.45,
       "is_alert": true
     },
     {
@@ -2269,7 +2269,7 @@
       "summary": "",
       "raw_score": 12.084,
       "themes": [],
-      "score": 6.39,
+      "score": 6.41,
       "is_alert": true
     },
     {
@@ -2283,7 +2283,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 6.39,
+      "score": 6.41,
       "is_alert": true
     },
     {
@@ -2295,7 +2295,7 @@
       "summary": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
       "raw_score": 12.092,
       "themes": [],
-      "score": 6.39,
+      "score": 6.41,
       "is_alert": true
     },
     {
@@ -2307,7 +2307,7 @@
       "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
       "raw_score": 12.005,
       "themes": [],
-      "score": 6.37,
+      "score": 6.39,
       "is_alert": true
     },
     {
@@ -2321,7 +2321,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 6.36,
+      "score": 6.38,
       "is_alert": true
     },
     {
@@ -2335,7 +2335,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 6.27,
+      "score": 6.28,
       "is_alert": true
     },
     {
@@ -2347,7 +2347,7 @@
       "summary": "",
       "raw_score": 11.057,
       "themes": [],
-      "score": 6.15,
+      "score": 6.17,
       "is_alert": true
     },
     {
@@ -2361,7 +2361,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 6.13,
+      "score": 6.15,
       "is_alert": true
     },
     {
@@ -2375,7 +2375,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.05,
+      "score": 6.07,
       "is_alert": true
     },
     {
@@ -2389,7 +2389,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.04,
+      "score": 6.06,
       "is_alert": true
     },
     {
@@ -2403,7 +2403,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.04,
+      "score": 6.06,
       "is_alert": true
     },
     {
@@ -2417,7 +2417,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.04,
+      "score": 6.06,
       "is_alert": true
     },
     {
@@ -2431,7 +2431,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.03,
+      "score": 6.05,
       "is_alert": true
     },
     {
@@ -2445,7 +2445,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.02,
+      "score": 6.04,
       "is_alert": true
     },
     {
@@ -2459,7 +2459,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.02,
+      "score": 6.04,
+      "is_alert": true
+    },
+    {
+      "id": "2273891245ab0b8c",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "source": "NYT World",
+      "published_at": "2026-12-19T18:17:53+00:00",
+      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "raw_score": 10.514,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 6.04,
       "is_alert": true
     },
     {
@@ -2473,7 +2487,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.02,
+      "score": 6.03,
       "is_alert": true
     },
     {
@@ -2485,7 +2499,7 @@
       "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
       "raw_score": 10.194,
       "themes": [],
-      "score": 5.95,
+      "score": 5.96,
       "is_alert": true
     },
     {
@@ -2497,7 +2511,7 @@
       "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
       "raw_score": 10.096,
       "themes": [],
-      "score": 5.92,
+      "score": 5.94,
       "is_alert": true
     },
     {
@@ -2509,19 +2523,7 @@
       "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
       "raw_score": 10.024,
       "themes": [],
-      "score": 5.91,
-      "is_alert": true
-    },
-    {
-      "id": "e0da484d71099f72",
-      "title": "FuelCell Energy earnings missed by $0.19, revenue topped estimates",
-      "url": "https://www.investing.com/news/earnings/fuelcell-energy-earnings-missed-by-019-revenue-topped-estimates-5092422",
-      "source": "Investing.com News",
-      "published_at": "2026-12-17T12:36:58+00:00",
-      "summary": "",
-      "raw_score": 9.889,
-      "themes": [],
-      "score": 5.88,
+      "score": 5.92,
       "is_alert": true
     },
     {
@@ -2533,7 +2535,19 @@
       "summary": "",
       "raw_score": 9.864,
       "themes": [],
-      "score": 5.87,
+      "score": 5.89,
+      "is_alert": true
+    },
+    {
+      "id": "e0da484d71099f72",
+      "title": "FuelCell Energy earnings missed by $0.19, revenue topped estimates",
+      "url": "https://www.investing.com/news/earnings/fuelcell-energy-earnings-missed-by-019-revenue-topped-estimates-5092422",
+      "source": "Investing.com News",
+      "published_at": "2026-12-17T12:36:58+00:00",
+      "summary": "",
+      "raw_score": 9.889,
+      "themes": [],
+      "score": 5.89,
       "is_alert": true
     },
     {
@@ -2545,55 +2559,7 @@
       "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
       "raw_score": 9.569,
       "themes": [],
-      "score": 5.8,
-      "is_alert": true
-    },
-    {
-      "id": "9d3cd6a257cf6cda",
-      "title": "Bitcoin back below $47k as rates, security jitters persist",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
-      "source": "Investing.com News",
-      "published_at": "2026-12-14T15:07:56+00:00",
-      "summary": "",
-      "raw_score": 8.653,
-      "themes": [],
-      "score": 5.59,
-      "is_alert": true
-    },
-    {
-      "id": "7417ba5206d735be",
-      "title": "Dollar clings near 21-month peak before G7 rate gauntlet",
-      "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-14T11:09:28+00:00",
-      "summary": "",
-      "raw_score": 8.653,
-      "themes": [],
-      "score": 5.59,
-      "is_alert": true
-    },
-    {
-      "id": "e0be66cbe6905867",
-      "title": "Citi sees further yen strength against the Australian dollar",
-      "url": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-15T10:19:48+00:00",
-      "summary": "",
-      "raw_score": 8.653,
-      "themes": [],
-      "score": 5.59,
-      "is_alert": true
-    },
-    {
-      "id": "af1fdb5ec7c61dc2",
-      "title": "Dollar holds ground as traders brace for more rate rises",
-      "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-16T02:18:40+00:00",
-      "summary": "",
-      "raw_score": 8.642,
-      "themes": [],
-      "score": 5.59,
+      "score": 5.82,
       "is_alert": true
     },
     {
@@ -2605,19 +2571,7 @@
       "summary": "",
       "raw_score": 8.674,
       "themes": [],
-      "score": 5.59,
-      "is_alert": true
-    },
-    {
-      "id": "79aa09d3c03e1629",
-      "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
-      "url": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-16T19:53:48+00:00",
-      "summary": "",
-      "raw_score": 8.642,
-      "themes": [],
-      "score": 5.59,
+      "score": 5.61,
       "is_alert": true
     },
     {
@@ -2629,7 +2583,7 @@
       "summary": "",
       "raw_score": 8.674,
       "themes": [],
-      "score": 5.59,
+      "score": 5.61,
       "is_alert": true
     },
     {
@@ -2641,7 +2595,43 @@
       "summary": "",
       "raw_score": 8.631,
       "themes": [],
-      "score": 5.58,
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "9d3cd6a257cf6cda",
+      "title": "Bitcoin back below $47k as rates, security jitters persist",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
+      "source": "Investing.com News",
+      "published_at": "2026-12-14T15:07:56+00:00",
+      "summary": "",
+      "raw_score": 8.653,
+      "themes": [],
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "7417ba5206d735be",
+      "title": "Dollar clings near 21-month peak before G7 rate gauntlet",
+      "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-14T11:09:28+00:00",
+      "summary": "",
+      "raw_score": 8.653,
+      "themes": [],
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "e0be66cbe6905867",
+      "title": "Citi sees further yen strength against the Australian dollar",
+      "url": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-15T10:19:48+00:00",
+      "summary": "",
+      "raw_score": 8.653,
+      "themes": [],
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2653,7 +2643,19 @@
       "summary": "",
       "raw_score": 8.621,
       "themes": [],
-      "score": 5.58,
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "af1fdb5ec7c61dc2",
+      "title": "Dollar holds ground as traders brace for more rate rises",
+      "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-16T02:18:40+00:00",
+      "summary": "",
+      "raw_score": 8.642,
+      "themes": [],
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2665,7 +2667,19 @@
       "summary": "",
       "raw_score": 8.621,
       "themes": [],
-      "score": 5.58,
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "79aa09d3c03e1629",
+      "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
+      "url": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-16T19:53:48+00:00",
+      "summary": "",
+      "raw_score": 8.642,
+      "themes": [],
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2677,7 +2691,7 @@
       "summary": "",
       "raw_score": 8.621,
       "themes": [],
-      "score": 5.58,
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2689,19 +2703,7 @@
       "summary": "",
       "raw_score": 8.621,
       "themes": [],
-      "score": 5.58,
-      "is_alert": true
-    },
-    {
-      "id": "81c8301797858d3e",
-      "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
-      "url": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-17T19:49:18+00:00",
-      "summary": "",
-      "raw_score": 8.6,
-      "themes": [],
-      "score": 5.58,
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2713,7 +2715,31 @@
       "summary": "",
       "raw_score": 8.631,
       "themes": [],
-      "score": 5.58,
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "1dceddbe84df50e4",
+      "title": "Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T19:13:54+00:00",
+      "summary": "",
+      "raw_score": 8.631,
+      "themes": [],
+      "score": 5.6,
+      "is_alert": true
+    },
+    {
+      "id": "81c8301797858d3e",
+      "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
+      "url": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-17T19:49:18+00:00",
+      "summary": "",
+      "raw_score": 8.6,
+      "themes": [],
+      "score": 5.59,
       "is_alert": true
     },
     {
@@ -2725,7 +2751,7 @@
       "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
       "raw_score": 8.086,
       "themes": [],
-      "score": 5.46,
+      "score": 5.47,
       "is_alert": true
     },
     {
@@ -2737,55 +2763,7 @@
       "summary": "",
       "raw_score": 7.463,
       "themes": [],
-      "score": 5.31,
-      "is_alert": true
-    },
-    {
-      "id": "ce4603edfab0cd11",
-      "title": "Why is Euroapi stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-euroapi-stock-surging-today-93CH-5094466",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-18T08:45:20+00:00",
-      "summary": "",
-      "raw_score": 7.444,
-      "themes": [],
-      "score": 5.31,
-      "is_alert": true
-    },
-    {
-      "id": "d59fda7b7f98ff04",
-      "title": "Europe is winning on the things money can’t buy. Here is how?",
-      "url": "https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-12T22:15:58+00:00",
-      "summary": "",
-      "raw_score": 7.389,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "5c43ea1fb6bb030c",
-      "title": "Europe’s 2027 elections: Political uncertainty, but limited market risks, UBS says",
-      "url": "https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-12T21:39:41+00:00",
-      "summary": "",
-      "raw_score": 7.398,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "503656ede6877943",
-      "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
-      "url": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-12T20:21:31+00:00",
-      "summary": "",
-      "raw_score": 7.407,
-      "themes": [],
-      "score": 5.3,
+      "score": 5.33,
       "is_alert": true
     },
     {
@@ -2797,7 +2775,7 @@
       "summary": "",
       "raw_score": 7.417,
       "themes": [],
-      "score": 5.3,
+      "score": 5.32,
       "is_alert": true
     },
     {
@@ -2809,55 +2787,7 @@
       "summary": "",
       "raw_score": 7.426,
       "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "7b2d50f8a18aa79e",
-      "title": "Europe gas stabilizes near 2-month lows as thin storage offset LNG flood",
-      "url": "https://www.investing.com/news/commodities-news/europe-gas-stabilizes-near-2month-lows-as-thin-storage-offset-lng-flood-5086840",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-15T10:40:41+00:00",
-      "summary": "",
-      "raw_score": 7.389,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "33adcc49ab193d25",
-      "title": "European chip stocks 2027 outlook: Best setups after steep pullbacks",
-      "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-2027-outlook-best-setups-after-steep-pullbacks-93CH-5087264",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-15T12:17:42+00:00",
-      "summary": "",
-      "raw_score": 7.407,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "bedb7df0e9136e56",
-      "title": "European Commission proposes new recycling rules to boost industry, security",
-      "url": "https://www.investing.com/news/commodities-news/european-commission-proposes-new-recycling-rules-to-boost-industry-security-5087756",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-15T17:12:44+00:00",
-      "summary": "",
-      "raw_score": 7.407,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "275ec12b27bc06e0",
-      "title": "Agilyx at Noble Capital Markets conference: Europe pivot gains pace",
-      "url": "https://www.investing.com/news/transcripts/agilyx-at-noble-capital-markets-conference-europe-pivot-gains-pace-93CH-5090657",
-      "source": "Investing.com News",
-      "published_at": "2026-12-16T17:38:59+00:00",
-      "summary": "",
-      "raw_score": 7.407,
-      "themes": [],
-      "score": 5.3,
+      "score": 5.32,
       "is_alert": true
     },
     {
@@ -2869,43 +2799,55 @@
       "summary": "",
       "raw_score": 7.417,
       "themes": [],
-      "score": 5.3,
+      "score": 5.32,
       "is_alert": true
     },
     {
-      "id": "c84b572bb3f25305",
-      "title": "European gas slides over 2% on LNG flood and milder weather",
-      "url": "https://www.investing.com/news/commodities-news/european-gas-slides-over-2-on-lng-flood-and-milder-weather-5089352",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-16T10:13:00+00:00",
-      "summary": "",
-      "raw_score": 7.398,
-      "themes": [],
-      "score": 5.3,
-      "is_alert": true
-    },
-    {
-      "id": "c1bbac56f597320e",
-      "title": "Citi names top European gaming and internet stock picks for 2027",
-      "url": "https://www.investing.com/news/stock-market-news/citi-names-top-european-gaming-and-internet-stock-picks-for-2027-5091626",
+      "id": "ce4603edfab0cd11",
+      "title": "Why is Euroapi stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-euroapi-stock-surging-today-93CH-5094466",
       "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-17T05:02:15+00:00",
+      "published_at": "2026-12-18T08:45:20+00:00",
       "summary": "",
-      "raw_score": 7.398,
+      "raw_score": 7.444,
       "themes": [],
-      "score": 5.3,
+      "score": 5.32,
       "is_alert": true
     },
     {
-      "id": "299f708a9c45dc5d",
-      "title": "Analysis-Europe’s industrial decline extends to sugar as factories shut and growers quit",
-      "url": "https://www.investing.com/news/stock-market-news/analysiseuropes-industrial-decline-extends-to-sugar-as-factories-shut-and-growers-quit-5094880",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-18T15:36:34+00:00",
+      "id": "d59fda7b7f98ff04",
+      "title": "Europe is winning on the things money can’t buy. Here is how?",
+      "url": "https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-12T22:15:58+00:00",
       "summary": "",
       "raw_score": 7.389,
       "themes": [],
-      "score": 5.3,
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "5c43ea1fb6bb030c",
+      "title": "Europe’s 2027 elections: Political uncertainty, but limited market risks, UBS says",
+      "url": "https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-12T21:39:41+00:00",
+      "summary": "",
+      "raw_score": 7.398,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "503656ede6877943",
+      "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
+      "url": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-12T20:21:31+00:00",
+      "summary": "",
+      "raw_score": 7.407,
+      "themes": [],
+      "score": 5.31,
       "is_alert": true
     },
     {
@@ -2917,7 +2859,79 @@
       "summary": "",
       "raw_score": 7.38,
       "themes": [],
-      "score": 5.29,
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "7b2d50f8a18aa79e",
+      "title": "Europe gas stabilizes near 2-month lows as thin storage offset LNG flood",
+      "url": "https://www.investing.com/news/commodities-news/europe-gas-stabilizes-near-2month-lows-as-thin-storage-offset-lng-flood-5086840",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-15T10:40:41+00:00",
+      "summary": "",
+      "raw_score": 7.389,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "33adcc49ab193d25",
+      "title": "European chip stocks 2027 outlook: Best setups after steep pullbacks",
+      "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-2027-outlook-best-setups-after-steep-pullbacks-93CH-5087264",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-15T12:17:42+00:00",
+      "summary": "",
+      "raw_score": 7.407,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "bedb7df0e9136e56",
+      "title": "European Commission proposes new recycling rules to boost industry, security",
+      "url": "https://www.investing.com/news/commodities-news/european-commission-proposes-new-recycling-rules-to-boost-industry-security-5087756",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-15T17:12:44+00:00",
+      "summary": "",
+      "raw_score": 7.407,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "275ec12b27bc06e0",
+      "title": "Agilyx at Noble Capital Markets conference: Europe pivot gains pace",
+      "url": "https://www.investing.com/news/transcripts/agilyx-at-noble-capital-markets-conference-europe-pivot-gains-pace-93CH-5090657",
+      "source": "Investing.com News",
+      "published_at": "2026-12-16T17:38:59+00:00",
+      "summary": "",
+      "raw_score": 7.407,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "c84b572bb3f25305",
+      "title": "European gas slides over 2% on LNG flood and milder weather",
+      "url": "https://www.investing.com/news/commodities-news/european-gas-slides-over-2-on-lng-flood-and-milder-weather-5089352",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-16T10:13:00+00:00",
+      "summary": "",
+      "raw_score": 7.398,
+      "themes": [],
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "c1bbac56f597320e",
+      "title": "Citi names top European gaming and internet stock picks for 2027",
+      "url": "https://www.investing.com/news/stock-market-news/citi-names-top-european-gaming-and-internet-stock-picks-for-2027-5091626",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-17T05:02:15+00:00",
+      "summary": "",
+      "raw_score": 7.398,
+      "themes": [],
+      "score": 5.31,
       "is_alert": true
     },
     {
@@ -2929,7 +2943,7 @@
       "summary": "",
       "raw_score": 7.38,
       "themes": [],
-      "score": 5.29,
+      "score": 5.31,
       "is_alert": true
     },
     {
@@ -2941,7 +2955,19 @@
       "summary": "",
       "raw_score": 7.38,
       "themes": [],
-      "score": 5.29,
+      "score": 5.31,
+      "is_alert": true
+    },
+    {
+      "id": "299f708a9c45dc5d",
+      "title": "Analysis-Europe’s industrial decline extends to sugar as factories shut and growers quit",
+      "url": "https://www.investing.com/news/stock-market-news/analysiseuropes-industrial-decline-extends-to-sugar-as-factories-shut-and-growers-quit-5094880",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-18T15:36:34+00:00",
+      "summary": "",
+      "raw_score": 7.389,
+      "themes": [],
+      "score": 5.31,
       "is_alert": true
     },
     {
@@ -2953,7 +2979,7 @@
       "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
       "raw_score": 7.273,
       "themes": [],
-      "score": 5.27,
+      "score": 5.28,
       "is_alert": true
     },
     {
@@ -2965,7 +2991,7 @@
       "summary": "Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.",
       "raw_score": 7.186,
       "themes": [],
-      "score": 5.25,
+      "score": 5.26,
       "is_alert": true
     },
     {
@@ -2977,7 +3003,7 @@
       "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
       "raw_score": 5.308,
       "themes": [],
-      "score": 4.81,
+      "score": 4.82,
       "is_alert": false
     },
     {
@@ -2989,7 +3015,7 @@
       "summary": "",
       "raw_score": 4.95,
       "themes": [],
-      "score": 4.73,
+      "score": 4.74,
       "is_alert": false
     },
     {
@@ -3001,7 +3027,7 @@
       "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
       "raw_score": 4.872,
       "themes": [],
-      "score": 4.71,
+      "score": 4.72,
       "is_alert": false
     },
     {
@@ -3013,7 +3039,7 @@
       "summary": "The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.",
       "raw_score": 4.819,
       "themes": [],
-      "score": 4.7,
+      "score": 4.71,
       "is_alert": false
     },
     {
@@ -3025,7 +3051,7 @@
       "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
       "raw_score": 4.813,
       "themes": [],
-      "score": 4.7,
+      "score": 4.71,
       "is_alert": false
     },
     {
@@ -3037,7 +3063,7 @@
       "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
       "raw_score": 4.819,
       "themes": [],
-      "score": 4.7,
+      "score": 4.71,
       "is_alert": false
     },
     {
@@ -3049,7 +3075,7 @@
       "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
       "raw_score": 4.825,
       "themes": [],
-      "score": 4.7,
+      "score": 4.71,
       "is_alert": false
     },
     {
@@ -3061,7 +3087,7 @@
       "summary": "Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.",
       "raw_score": 4.79,
       "themes": [],
-      "score": 4.69,
+      "score": 4.7,
       "is_alert": false
     },
     {
@@ -3073,7 +3099,43 @@
       "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
       "raw_score": 4.779,
       "themes": [],
-      "score": 4.69,
+      "score": 4.7,
+      "is_alert": false
+    },
+    {
+      "id": "93bf94ee26f1d484",
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-14T10:01:39+00:00",
+      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "raw_score": 3.357,
+      "themes": [],
+      "score": 4.37,
+      "is_alert": false
+    },
+    {
+      "id": "dfe3c202f9f59af9",
+      "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+      "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-15T20:13:02+00:00",
+      "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
+      "raw_score": 3.369,
+      "themes": [],
+      "score": 4.37,
+      "is_alert": false
+    },
+    {
+      "id": "4809516effb90a60",
+      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "source": "NYT Economy",
+      "published_at": "2026-12-07T15:18:30+00:00",
+      "summary": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+      "raw_score": 3.369,
+      "themes": [],
+      "score": 4.37,
       "is_alert": false
     },
     {
@@ -3089,18 +3151,6 @@
       "is_alert": false
     },
     {
-      "id": "93bf94ee26f1d484",
-      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-14T10:01:39+00:00",
-      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-      "raw_score": 3.357,
-      "themes": [],
-      "score": 4.36,
-      "is_alert": false
-    },
-    {
       "id": "e63858889dbba97d",
       "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
       "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
@@ -3108,30 +3158,6 @@
       "published_at": "2026-12-15T10:00:52+00:00",
       "summary": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
       "raw_score": 3.345,
-      "themes": [],
-      "score": 4.36,
-      "is_alert": false
-    },
-    {
-      "id": "dfe3c202f9f59af9",
-      "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
-      "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-15T20:13:02+00:00",
-      "summary": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
-      "raw_score": 3.369,
-      "themes": [],
-      "score": 4.36,
-      "is_alert": false
-    },
-    {
-      "id": "4809516effb90a60",
-      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-      "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-      "source": "NYT Economy",
-      "published_at": "2026-12-07T15:18:30+00:00",
-      "summary": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
-      "raw_score": 3.369,
       "themes": [],
       "score": 4.36,
       "is_alert": false
@@ -3147,6 +3173,32 @@
       "themes": [
         "Sanctions"
       ],
+      "score": 4.27,
+      "is_alert": false
+    },
+    {
+      "id": "89b8f67abb1a84ad",
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-18T23:48:00+00:00",
+      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+      "raw_score": 2.878,
+      "themes": [
+        "Sanctions"
+      ],
+      "score": 4.26,
+      "is_alert": false
+    },
+    {
+      "id": "549c63d6508df97e",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "source": "NYT World",
+      "published_at": "2026-12-19T20:04:12+00:00",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "raw_score": 2.885,
+      "themes": [],
       "score": 4.26,
       "is_alert": false
     },
@@ -3158,20 +3210,6 @@
       "published_at": "2026-12-17T10:08:23+00:00",
       "summary": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
       "raw_score": 2.871,
-      "themes": [
-        "Sanctions"
-      ],
-      "score": 4.25,
-      "is_alert": false
-    },
-    {
-      "id": "89b8f67abb1a84ad",
-      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-18T23:48:00+00:00",
-      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-      "raw_score": 2.878,
       "themes": [
         "Sanctions"
       ],
@@ -9004,6 +9042,90 @@
       "url": "https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
       "source": "Investing.com Stock Markets",
       "published_at": "2026-12-19T11:39:33+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "7ec69843682ca189",
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-19T19:29:36+00:00",
+      "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "a4bb6d7e6cb69da3",
+      "title": "Vietjet to take 14 new planes including first A330neo jets",
+      "url": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T19:46:57+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "c93e7eb87dbcdc7c",
+      "title": "Alphabet purchases by Grace Meng reported in custody accounts",
+      "url": "https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-reported-in-custody-accounts-93CH-5096558",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T19:06:01+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "62d93b8acebdf65c",
+      "title": "U.S. intel links Russia’s GRU to deadly Serbia factory blasts - report",
+      "url": "https://www.investing.com/news/economy-news/us-intel-links-russias-gru-to-deadly-serbia-factory-blasts--report-5096552",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T18:44:46+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "4300570f5e000227",
+      "title": "Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.",
+      "url": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T18:25:04+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "97faadcbdc3be3f7",
+      "title": "Why BCA says we are seeing the end of the real asset bull market",
+      "url": "https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T17:21:20+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.58,
+      "is_alert": false
+    },
+    {
+      "id": "f55eb3bee62f5b16",
+      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+      "source": "Investing.com News",
+      "published_at": "2026-12-19T17:01:49+00:00",
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
