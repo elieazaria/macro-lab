@@ -1,40 +1,24 @@
 {
-  "generated_at": "2026-12-31T18:37:01.388371+00:00",
+  "generated_at": "2027-01-01T00:19:14.546086+00:00",
   "meta": {
-    "total_articles_7j": 576,
-    "articles_today": 36,
-    "alerts_critiques": 167,
-    "score_moyen": 4.99,
+    "total_articles_7j": 541,
+    "articles_today": 29,
+    "alerts_critiques": 157,
+    "score_moyen": 4.98,
     "seuil_alerte": 5.0,
     "themes": {
-      "War/Conflict": 55,
-      "Inflation": 18,
-      "Geo Shock": 13,
+      "War/Conflict": 50,
+      "Inflation": 15,
+      "Geo Shock": 12,
       "Fed Emergency": 9,
-      "Central Bank": 9,
-      "Oil/Energy": 7,
+      "Central Bank": 6,
+      "Oil/Energy": 5,
       "Sanctions": 3,
       "Default": 3,
-      "Market Crash": 1,
-      "Banking Crisis": 1
+      "Market Crash": 2
     }
   },
   "articles": [
-    {
-      "id": "e417c12603f0689d",
-      "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
-      "url": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T01:16:45+00:00",
-      "summary": "",
-      "raw_score": 46.552,
-      "themes": [
-        "Inflation",
-        "Central Bank"
-      ],
-      "score": 15.0,
-      "is_alert": true
-    },
     {
       "id": "16bdbc64a05b95d1",
       "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
@@ -81,6 +65,34 @@
       "is_alert": true
     },
     {
+      "id": "8ef622e320b024dc",
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "source": "NYT Business",
+      "published_at": "2027-01-01T00:08:35+00:00",
+      "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+      "raw_score": 51.332,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 15.0,
+      "is_alert": true
+    },
+    {
+      "id": "4c6d529fc0458ed5",
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T23:42:56+00:00",
+      "summary": "",
+      "raw_score": 52.41,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 15.0,
+      "is_alert": true
+    },
+    {
       "id": "59fa5bfcbb8fa504",
       "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
       "url": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
@@ -92,21 +104,7 @@
         "Fed Emergency",
         "Inflation"
       ],
-      "score": 13.91,
-      "is_alert": true
-    },
-    {
-      "id": "b0f58a1f65b7a1f3",
-      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-      "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T08:07:09+00:00",
-      "summary": "",
-      "raw_score": 38.718,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 13.81,
+      "score": 13.78,
       "is_alert": true
     },
     {
@@ -121,7 +119,7 @@
         "War/Conflict",
         "Oil/Energy"
       ],
-      "score": 13.44,
+      "score": 13.32,
       "is_alert": true
     },
     {
@@ -136,7 +134,7 @@
         "Fed Emergency",
         "Inflation"
       ],
-      "score": 13.33,
+      "score": 13.22,
       "is_alert": true
     },
     {
@@ -151,7 +149,7 @@
         "Inflation",
         "Central Bank"
       ],
-      "score": 12.66,
+      "score": 12.55,
       "is_alert": true
     },
     {
@@ -165,7 +163,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 12.5,
+      "score": 12.4,
       "is_alert": true
     },
     {
@@ -180,7 +178,7 @@
         "War/Conflict",
         "Geo Shock"
       ],
-      "score": 12.41,
+      "score": 12.3,
       "is_alert": true
     },
     {
@@ -195,22 +193,7 @@
         "Inflation",
         "Central Bank"
       ],
-      "score": 12.29,
-      "is_alert": true
-    },
-    {
-      "id": "7be0b1a7691aee50",
-      "title": "Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes",
-      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T00:48:18+00:00",
-      "summary": "",
-      "raw_score": 32.883,
-      "themes": [
-        "Inflation",
-        "Central Bank"
-      ],
-      "score": 12.28,
+      "score": 12.19,
       "is_alert": true
     },
     {
@@ -224,7 +207,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 11.86,
+      "score": 11.76,
       "is_alert": true
     },
     {
@@ -238,7 +221,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 11.55,
+      "score": 11.46,
       "is_alert": true
     },
     {
@@ -252,7 +235,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 11.53,
+      "score": 11.44,
       "is_alert": true
     },
     {
@@ -266,7 +249,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 11.51,
+      "score": 11.41,
       "is_alert": true
     },
     {
@@ -280,7 +263,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 11.47,
+      "score": 11.38,
       "is_alert": true
     },
     {
@@ -294,7 +277,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 11.46,
+      "score": 11.37,
       "is_alert": true
     },
     {
@@ -308,7 +291,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 10.87,
+      "score": 10.79,
       "is_alert": true
     },
     {
@@ -322,7 +305,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 10.87,
+      "score": 10.79,
       "is_alert": true
     },
     {
@@ -336,7 +319,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 10.6,
+      "score": 10.52,
       "is_alert": true
     },
     {
@@ -350,7 +333,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 10.57,
+      "score": 10.49,
       "is_alert": true
     },
     {
@@ -364,7 +347,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 10.57,
+      "score": 10.49,
       "is_alert": true
     },
     {
@@ -376,7 +359,7 @@
       "summary": "",
       "raw_score": 25.894,
       "themes": [],
-      "score": 10.44,
+      "score": 10.36,
       "is_alert": true
     },
     {
@@ -390,22 +373,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 10.26,
-      "is_alert": true
-    },
-    {
-      "id": "26dc96ce62096d07",
-      "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
-      "source": "NYT Economy",
-      "published_at": "2026-12-10T17:36:52+00:00",
-      "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
-      "raw_score": 25.03,
-      "themes": [
-        "Inflation",
-        "Oil/Energy"
-      ],
-      "score": 10.21,
+      "score": 10.19,
       "is_alert": true
     },
     {
@@ -419,7 +387,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 10.19,
+      "score": 10.12,
       "is_alert": true
     },
     {
@@ -433,21 +401,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 9.9,
-      "is_alert": true
-    },
-    {
-      "id": "7914dd7a07040efc",
-      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:01:20+00:00",
-      "summary": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-      "raw_score": 23.133,
-      "themes": [
-        "Geo Shock"
-      ],
-      "score": 9.71,
+      "score": 9.83,
       "is_alert": true
     },
     {
@@ -461,7 +415,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 9.64,
+      "score": 9.57,
       "is_alert": true
     },
     {
@@ -475,7 +429,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.61,
+      "score": 9.55,
       "is_alert": true
     },
     {
@@ -489,21 +443,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.61,
-      "is_alert": true
-    },
-    {
-      "id": "6d414bec8f79cfc4",
-      "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
-      "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T08:49:48+00:00",
-      "summary": "",
-      "raw_score": 22.688,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 9.59,
+      "score": 9.54,
       "is_alert": true
     },
     {
@@ -517,7 +457,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.58,
+      "score": 9.52,
       "is_alert": true
     },
     {
@@ -531,49 +471,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.58,
-      "is_alert": true
-    },
-    {
-      "id": "03a25d39081fcf3d",
-      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-      "url": "https://www.investing.com/news/stock-market-news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-5105857",
-      "source": "Investing.com News",
-      "published_at": "2026-12-29T16:37:46+00:00",
-      "summary": "",
-      "raw_score": 22.632,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 9.58,
-      "is_alert": true
-    },
-    {
-      "id": "6f8b321e68e83346",
-      "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
-      "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
-      "source": "Investing.com News",
-      "published_at": "2026-12-31T01:45:04+00:00",
-      "summary": "",
-      "raw_score": 22.632,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 9.58,
-      "is_alert": true
-    },
-    {
-      "id": "e78c0c196638e468",
-      "title": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",
-      "url": "https://www.investing.com/news/economy-news/outflows-iran-war-end-indian-shares-11year-winning-streak-earnings-brighten-2027-outlook-5108507",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-31T08:42:37+00:00",
-      "summary": "",
-      "raw_score": 22.632,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 9.58,
+      "score": 9.52,
       "is_alert": true
     },
     {
@@ -587,7 +485,49 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.58,
+      "score": 9.52,
+      "is_alert": true
+    },
+    {
+      "id": "03a25d39081fcf3d",
+      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+      "url": "https://www.investing.com/news/stock-market-news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-5105857",
+      "source": "Investing.com News",
+      "published_at": "2026-12-29T16:37:46+00:00",
+      "summary": "",
+      "raw_score": 22.632,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 9.51,
+      "is_alert": true
+    },
+    {
+      "id": "6f8b321e68e83346",
+      "title": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+      "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T01:45:04+00:00",
+      "summary": "",
+      "raw_score": 22.632,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 9.51,
+      "is_alert": true
+    },
+    {
+      "id": "e78c0c196638e468",
+      "title": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",
+      "url": "https://www.investing.com/news/economy-news/outflows-iran-war-end-indian-shares-11year-winning-streak-earnings-brighten-2027-outlook-5108507",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T08:42:37+00:00",
+      "summary": "",
+      "raw_score": 22.632,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 9.51,
       "is_alert": true
     },
     {
@@ -601,7 +541,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.55,
+      "score": 9.49,
       "is_alert": true
     },
     {
@@ -615,7 +555,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.45,
+      "score": 9.39,
       "is_alert": true
     },
     {
@@ -629,7 +569,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.45,
+      "score": 9.39,
       "is_alert": true
     },
     {
@@ -643,7 +583,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.45,
+      "score": 9.39,
       "is_alert": true
     },
     {
@@ -658,7 +598,7 @@
         "Fed Emergency",
         "Inflation"
       ],
-      "score": 9.44,
+      "score": 9.38,
       "is_alert": true
     },
     {
@@ -672,21 +612,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.44,
-      "is_alert": true
-    },
-    {
-      "id": "38022642f35944e4",
-      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T17:33:12+00:00",
-      "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-      "raw_score": 22.089,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 9.43,
+      "score": 9.38,
       "is_alert": true
     },
     {
@@ -700,7 +626,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.42,
+      "score": 9.36,
       "is_alert": true
     },
     {
@@ -714,22 +640,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.42,
-      "is_alert": true
-    },
-    {
-      "id": "b4079267d1714364",
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T10:00:50+00:00",
-      "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-      "raw_score": 21.983,
-      "themes": [
-        "War/Conflict",
-        "Oil/Energy"
-      ],
-      "score": 9.41,
+      "score": 9.36,
       "is_alert": true
     },
     {
@@ -743,7 +654,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.41,
+      "score": 9.35,
       "is_alert": true
     },
     {
@@ -757,7 +668,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.4,
+      "score": 9.34,
       "is_alert": true
     },
     {
@@ -771,7 +682,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.38,
+      "score": 9.32,
       "is_alert": true
     },
     {
@@ -785,21 +696,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 9.36,
-      "is_alert": true
-    },
-    {
-      "id": "ca0e415a9a28b37e",
-      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-      "url": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T00:30:27+00:00",
-      "summary": "",
-      "raw_score": 21.481,
-      "themes": [
-        "Banking Crisis"
-      ],
-      "score": 9.27,
+      "score": 9.3,
       "is_alert": true
     },
     {
@@ -813,7 +710,7 @@
       "themes": [
         "Sanctions"
       ],
-      "score": 9.26,
+      "score": 9.2,
       "is_alert": true
     },
     {
@@ -827,7 +724,7 @@
       "themes": [
         "Sanctions"
       ],
-      "score": 9.26,
+      "score": 9.2,
       "is_alert": true
     },
     {
@@ -841,7 +738,7 @@
       "themes": [
         "Fed Emergency"
       ],
-      "score": 9.25,
+      "score": 9.19,
       "is_alert": true
     },
     {
@@ -853,7 +750,7 @@
       "summary": "",
       "raw_score": 21.066,
       "themes": [],
-      "score": 9.16,
+      "score": 9.11,
       "is_alert": true
     },
     {
@@ -865,7 +762,7 @@
       "summary": "",
       "raw_score": 21.014,
       "themes": [],
-      "score": 9.15,
+      "score": 9.09,
       "is_alert": true
     },
     {
@@ -877,7 +774,7 @@
       "summary": "",
       "raw_score": 20.936,
       "themes": [],
-      "score": 9.13,
+      "score": 9.07,
       "is_alert": true
     },
     {
@@ -889,7 +786,7 @@
       "summary": "",
       "raw_score": 20.91,
       "themes": [],
-      "score": 9.12,
+      "score": 9.07,
       "is_alert": true
     },
     {
@@ -901,7 +798,7 @@
       "summary": "",
       "raw_score": 20.91,
       "themes": [],
-      "score": 9.12,
+      "score": 9.07,
       "is_alert": true
     },
     {
@@ -913,7 +810,7 @@
       "summary": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
       "raw_score": 20.265,
       "themes": [],
-      "score": 8.95,
+      "score": 8.9,
       "is_alert": true
     },
     {
@@ -925,7 +822,7 @@
       "summary": "",
       "raw_score": 19.802,
       "themes": [],
-      "score": 8.83,
+      "score": 8.78,
       "is_alert": true
     },
     {
@@ -937,7 +834,7 @@
       "summary": "",
       "raw_score": 19.729,
       "themes": [],
-      "score": 8.81,
+      "score": 8.76,
       "is_alert": true
     },
     {
@@ -951,7 +848,7 @@
       "themes": [
         "Market Crash"
       ],
-      "score": 8.62,
+      "score": 8.57,
       "is_alert": true
     },
     {
@@ -963,7 +860,21 @@
       "summary": "",
       "raw_score": 19.012,
       "themes": [],
-      "score": 8.62,
+      "score": 8.57,
+      "is_alert": true
+    },
+    {
+      "id": "8b462779525a0a6c",
+      "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T22:29:33+00:00",
+      "summary": "",
+      "raw_score": 18.919,
+      "themes": [
+        "Market Crash"
+      ],
+      "score": 8.55,
       "is_alert": true
     },
     {
@@ -975,7 +886,7 @@
       "summary": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
       "raw_score": 18.465,
       "themes": [],
-      "score": 8.48,
+      "score": 8.43,
       "is_alert": true
     },
     {
@@ -989,21 +900,19 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.43,
+      "score": 8.38,
       "is_alert": true
     },
     {
-      "id": "ccd31c0b7c0b8ceb",
-      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "id": "f8718449b089a6a4",
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
       "source": "NYT World",
-      "published_at": "2026-12-25T15:50:06+00:00",
-      "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-      "raw_score": 18.204,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 8.41,
+      "published_at": "2026-12-31T23:25:46+00:00",
+      "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "raw_score": 18.246,
+      "themes": [],
+      "score": 8.38,
       "is_alert": true
     },
     {
@@ -1017,7 +926,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.4,
+      "score": 8.35,
       "is_alert": true
     },
     {
@@ -1031,7 +940,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.36,
+      "score": 8.32,
       "is_alert": true
     },
     {
@@ -1045,19 +954,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 8.32,
-      "is_alert": true
-    },
-    {
-      "id": "a59c729b1a9313d1",
-      "title": "The Fed, A.I. and Other Big Questions for 2027",
-      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-30T12:16:46+00:00",
-      "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
-      "raw_score": 17.81,
-      "themes": [],
-      "score": 8.31,
+      "score": 8.27,
       "is_alert": true
     },
     {
@@ -1071,7 +968,19 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 8.3,
+      "score": 8.26,
+      "is_alert": true
+    },
+    {
+      "id": "a59c729b1a9313d1",
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-30T12:16:46+00:00",
+      "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+      "raw_score": 17.81,
+      "themes": [],
+      "score": 8.26,
       "is_alert": true
     },
     {
@@ -1085,7 +994,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.3,
+      "score": 8.25,
       "is_alert": true
     },
     {
@@ -1099,7 +1008,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.3,
+      "score": 8.25,
       "is_alert": true
     },
     {
@@ -1113,7 +1022,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.3,
+      "score": 8.25,
       "is_alert": true
     },
     {
@@ -1127,7 +1036,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.29,
+      "score": 8.24,
       "is_alert": true
     },
     {
@@ -1141,7 +1050,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 8.28,
+      "score": 8.24,
       "is_alert": true
     },
     {
@@ -1155,21 +1064,7 @@
       "themes": [
         "Geo Shock"
       ],
-      "score": 8.2,
-      "is_alert": true
-    },
-    {
-      "id": "da92c20a894fbc79",
-      "title": "China’s central bank vows to maintain financial market stability",
-      "url": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T11:13:11+00:00",
-      "summary": "",
-      "raw_score": 16.564,
-      "themes": [
-        "Central Bank"
-      ],
-      "score": 7.98,
+      "score": 8.15,
       "is_alert": true
     },
     {
@@ -1183,7 +1078,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.98,
+      "score": 7.94,
       "is_alert": true
     },
     {
@@ -1197,7 +1092,7 @@
       "themes": [
         "Central Bank"
       ],
-      "score": 7.65,
+      "score": 7.62,
       "is_alert": true
     },
     {
@@ -1211,21 +1106,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 7.65,
-      "is_alert": true
-    },
-    {
-      "id": "e88427eba41861da",
-      "title": "PepsiCo stock rating downgraded to Hold by Freedom Broker on GLP-1 headwinds",
-      "url": "https://www.investing.com/news/analyst-ratings/pepsico-stock-rating-downgraded-to-hold-by-freedom-broker-on-glp1-headwinds-93CH-5104833",
-      "source": "Investing.com News",
-      "published_at": "2026-12-28T15:50:51+00:00",
-      "summary": "",
-      "raw_score": 15.271,
-      "themes": [
-        "Default"
-      ],
-      "score": 7.64,
+      "score": 7.61,
       "is_alert": true
     },
     {
@@ -1239,7 +1120,21 @@
       "themes": [
         "Default"
       ],
-      "score": 7.64,
+      "score": 7.61,
+      "is_alert": true
+    },
+    {
+      "id": "e88427eba41861da",
+      "title": "PepsiCo stock rating downgraded to Hold by Freedom Broker on GLP-1 headwinds",
+      "url": "https://www.investing.com/news/analyst-ratings/pepsico-stock-rating-downgraded-to-hold-by-freedom-broker-on-glp1-headwinds-93CH-5104833",
+      "source": "Investing.com News",
+      "published_at": "2026-12-28T15:50:51+00:00",
+      "summary": "",
+      "raw_score": 15.271,
+      "themes": [
+        "Default"
+      ],
+      "score": 7.6,
       "is_alert": true
     },
     {
@@ -1253,7 +1148,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 7.64,
+      "score": 7.6,
       "is_alert": true
     },
     {
@@ -1267,7 +1162,7 @@
       "themes": [
         "Oil/Energy"
       ],
-      "score": 7.63,
+      "score": 7.6,
       "is_alert": true
     },
     {
@@ -1282,7 +1177,7 @@
         "War/Conflict",
         "Geo Shock"
       ],
-      "score": 7.49,
+      "score": 7.46,
       "is_alert": true
     },
     {
@@ -1294,7 +1189,7 @@
       "summary": "",
       "raw_score": 13.597,
       "themes": [],
-      "score": 7.2,
+      "score": 7.17,
       "is_alert": true
     },
     {
@@ -1306,19 +1201,19 @@
       "summary": "",
       "raw_score": 13.597,
       "themes": [],
-      "score": 7.2,
+      "score": 7.17,
       "is_alert": true
     },
     {
-      "id": "c10cd04045b15984",
-      "title": "Trump says he imposed 100% tariff on anthracite coal imports",
-      "url": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T01:30:22+00:00",
+      "id": "f0a4ec2b70154620",
+      "title": "Trump to impose 35% tariff on Canadian auto imports",
+      "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T23:08:24+00:00",
       "summary": "",
-      "raw_score": 13.58,
+      "raw_score": 13.597,
       "themes": [],
-      "score": 7.19,
+      "score": 7.17,
       "is_alert": true
     },
     {
@@ -1330,7 +1225,7 @@
       "summary": "",
       "raw_score": 13.564,
       "themes": [],
-      "score": 7.19,
+      "score": 7.16,
       "is_alert": true
     },
     {
@@ -1342,7 +1237,7 @@
       "summary": "",
       "raw_score": 13.564,
       "themes": [],
-      "score": 7.19,
+      "score": 7.16,
       "is_alert": true
     },
     {
@@ -1354,7 +1249,7 @@
       "summary": "",
       "raw_score": 13.514,
       "themes": [],
-      "score": 7.18,
+      "score": 7.15,
       "is_alert": true
     },
     {
@@ -1366,7 +1261,7 @@
       "summary": "",
       "raw_score": 13.497,
       "themes": [],
-      "score": 7.17,
+      "score": 7.14,
       "is_alert": true
     },
     {
@@ -1378,31 +1273,7 @@
       "summary": "",
       "raw_score": 12.361,
       "themes": [],
-      "score": 6.87,
-      "is_alert": true
-    },
-    {
-      "id": "c080746dd98ad53a",
-      "title": "Fed minutes, AI financing and cyberattacks - what’s moving markets",
-      "url": "https://www.investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-30T09:04:39+00:00",
-      "summary": "",
-      "raw_score": 12.346,
-      "themes": [],
-      "score": 6.87,
-      "is_alert": true
-    },
-    {
-      "id": "613dbb5a10d3578d",
-      "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
-      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-      "source": "NYT Economy",
-      "published_at": "2026-12-09T22:22:08+00:00",
-      "summary": "",
-      "raw_score": 12.346,
-      "themes": [],
-      "score": 6.87,
+      "score": 6.85,
       "is_alert": true
     },
     {
@@ -1414,19 +1285,7 @@
       "summary": "",
       "raw_score": 12.361,
       "themes": [],
-      "score": 6.87,
-      "is_alert": true
-    },
-    {
-      "id": "48fad794cbea0cd1",
-      "title": "Investors eye Fed minutes to close out volatile US stocks year",
-      "url": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-25T05:06:34+00:00",
-      "summary": "",
-      "raw_score": 12.33,
-      "themes": [],
-      "score": 6.86,
+      "score": 6.85,
       "is_alert": true
     },
     {
@@ -1438,7 +1297,7 @@
       "summary": "",
       "raw_score": 12.33,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
@@ -1450,19 +1309,7 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.86,
-      "is_alert": true
-    },
-    {
-      "id": "18dfbb438ec86f40",
-      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-29T10:34:10+00:00",
-      "summary": "",
-      "raw_score": 12.3,
-      "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
@@ -1474,7 +1321,7 @@
       "summary": "",
       "raw_score": 12.33,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
@@ -1486,7 +1333,19 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
+      "is_alert": true
+    },
+    {
+      "id": "c080746dd98ad53a",
+      "title": "Fed minutes, AI financing and cyberattacks - what’s moving markets",
+      "url": "https://www.investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-30T09:04:39+00:00",
+      "summary": "",
+      "raw_score": 12.346,
+      "themes": [],
+      "score": 6.84,
       "is_alert": true
     },
     {
@@ -1498,31 +1357,31 @@
       "summary": "",
       "raw_score": 12.315,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
-      "id": "9a06b4a5353a039c",
-      "title": "Fed minutes point to greater reliance on repo operations for money market pressure",
-      "url": "https://www.investing.com/news/economy-news/fed-minutes-point-to-greater-reliance-on-repo-operations-for-money-market-pressure-5107803",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-30T20:42:23+00:00",
+      "id": "613dbb5a10d3578d",
+      "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+      "source": "NYT Economy",
+      "published_at": "2026-12-09T22:22:08+00:00",
       "summary": "",
-      "raw_score": 12.3,
+      "raw_score": 12.346,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
-      "id": "c9ca04a3d9aaa38c",
-      "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
-      "url": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-30T21:54:23+00:00",
+      "id": "dc81fcb7f4b1257d",
+      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+      "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:48:22+00:00",
       "summary": "",
-      "raw_score": 12.3,
+      "raw_score": 12.33,
       "themes": [],
-      "score": 6.86,
+      "score": 6.84,
       "is_alert": true
     },
     {
@@ -1534,7 +1393,19 @@
       "summary": "",
       "raw_score": 12.285,
       "themes": [],
-      "score": 6.85,
+      "score": 6.83,
+      "is_alert": true
+    },
+    {
+      "id": "18dfbb438ec86f40",
+      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-29T10:34:10+00:00",
+      "summary": "",
+      "raw_score": 12.3,
+      "themes": [],
+      "score": 6.83,
       "is_alert": true
     },
     {
@@ -1546,7 +1417,31 @@
       "summary": "",
       "raw_score": 12.285,
       "themes": [],
-      "score": 6.85,
+      "score": 6.83,
+      "is_alert": true
+    },
+    {
+      "id": "9a06b4a5353a039c",
+      "title": "Fed minutes point to greater reliance on repo operations for money market pressure",
+      "url": "https://www.investing.com/news/economy-news/fed-minutes-point-to-greater-reliance-on-repo-operations-for-money-market-pressure-5107803",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-30T20:42:23+00:00",
+      "summary": "",
+      "raw_score": 12.3,
+      "themes": [],
+      "score": 6.83,
+      "is_alert": true
+    },
+    {
+      "id": "c9ca04a3d9aaa38c",
+      "title": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
+      "url": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-30T21:54:23+00:00",
+      "summary": "",
+      "raw_score": 12.3,
+      "themes": [],
+      "score": 6.83,
       "is_alert": true
     },
     {
@@ -1558,7 +1453,7 @@
       "summary": "",
       "raw_score": 12.285,
       "themes": [],
-      "score": 6.85,
+      "score": 6.83,
       "is_alert": true
     },
     {
@@ -1570,19 +1465,7 @@
       "summary": "",
       "raw_score": 12.285,
       "themes": [],
-      "score": 6.85,
-      "is_alert": true
-    },
-    {
-      "id": "1a6d1ba3f95d722d",
-      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
-      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
-      "source": "NYT Economy",
-      "published_at": "2026-12-10T17:44:48+00:00",
-      "summary": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
-      "raw_score": 12.092,
-      "themes": [],
-      "score": 6.8,
+      "score": 6.83,
       "is_alert": true
     },
     {
@@ -1594,7 +1477,7 @@
       "summary": "",
       "raw_score": 11.125,
       "themes": [],
-      "score": 6.55,
+      "score": 6.53,
       "is_alert": true
     },
     {
@@ -1606,7 +1489,7 @@
       "summary": "",
       "raw_score": 11.125,
       "themes": [],
-      "score": 6.55,
+      "score": 6.53,
       "is_alert": true
     },
     {
@@ -1618,21 +1501,19 @@
       "summary": "",
       "raw_score": 11.07,
       "themes": [],
-      "score": 6.53,
+      "score": 6.51,
       "is_alert": true
     },
     {
-      "id": "a963ffc5e1240030",
-      "title": "Dirtier Air, Dirtier Water",
-      "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-      "source": "NYT World",
-      "published_at": "2026-12-29T19:53:48+00:00",
-      "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
-      "raw_score": 10.719,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 6.44,
+      "id": "bb11475d12651512",
+      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T21:30:59+00:00",
+      "summary": "",
+      "raw_score": 11.07,
+      "themes": [],
+      "score": 6.51,
       "is_alert": true
     },
     {
@@ -1646,7 +1527,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.43,
+      "score": 6.42,
+      "is_alert": true
+    },
+    {
+      "id": "a963ffc5e1240030",
+      "title": "Dirtier Air, Dirtier Water",
+      "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+      "source": "NYT World",
+      "published_at": "2026-12-29T19:53:48+00:00",
+      "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+      "raw_score": 10.719,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 6.42,
       "is_alert": true
     },
     {
@@ -1660,21 +1555,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.42,
-      "is_alert": true
-    },
-    {
-      "id": "138388f7409f0d56",
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "source": "NYT Economy",
-      "published_at": "2026-12-18T02:34:47+00:00",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "raw_score": 10.615,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 6.41,
+      "score": 6.4,
       "is_alert": true
     },
     {
@@ -1688,21 +1569,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.4,
-      "is_alert": true
-    },
-    {
-      "id": "c1b47281fcc3dde7",
-      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-      "source": "NYT World",
-      "published_at": "2026-12-28T15:53:08+00:00",
-      "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
-      "raw_score": 10.564,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 6.4,
+      "score": 6.39,
       "is_alert": true
     },
     {
@@ -1716,7 +1583,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.4,
+      "score": 6.39,
+      "is_alert": true
+    },
+    {
+      "id": "138388f7409f0d56",
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "source": "NYT Economy",
+      "published_at": "2026-12-18T02:34:47+00:00",
+      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "raw_score": 10.615,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 6.39,
       "is_alert": true
     },
     {
@@ -1730,7 +1611,21 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.39,
+      "score": 6.38,
+      "is_alert": true
+    },
+    {
+      "id": "c1b47281fcc3dde7",
+      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+      "source": "NYT World",
+      "published_at": "2026-12-28T15:53:08+00:00",
+      "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+      "raw_score": 10.564,
+      "themes": [
+        "War/Conflict"
+      ],
+      "score": 6.38,
       "is_alert": true
     },
     {
@@ -1741,34 +1636,6 @@
       "published_at": "2026-12-23T20:23:08+00:00",
       "summary": "He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.",
       "raw_score": 10.526,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 6.39,
-      "is_alert": true
-    },
-    {
-      "id": "445b69355221e0a5",
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T16:17:26+00:00",
-      "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-      "raw_score": 10.501,
-      "themes": [
-        "War/Conflict"
-      ],
-      "score": 6.38,
-      "is_alert": true
-    },
-    {
-      "id": "92ff9eee717ee674",
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T15:34:32+00:00",
-      "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-      "raw_score": 10.476,
       "themes": [
         "War/Conflict"
       ],
@@ -1786,7 +1653,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 6.37,
+      "score": 6.36,
       "is_alert": true
     },
     {
@@ -1798,7 +1665,7 @@
       "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
       "raw_score": 9.964,
       "themes": [],
-      "score": 6.24,
+      "score": 6.23,
       "is_alert": true
     },
     {
@@ -1810,7 +1677,7 @@
       "summary": "",
       "raw_score": 9.864,
       "themes": [],
-      "score": 6.21,
+      "score": 6.2,
       "is_alert": true
     },
     {
@@ -1824,19 +1691,7 @@
       "themes": [
         "Default"
       ],
-      "score": 6.12,
-      "is_alert": true
-    },
-    {
-      "id": "71744c2c6239cafc",
-      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T07:33:18+00:00",
-      "summary": "",
-      "raw_score": 8.663,
-      "themes": [],
-      "score": 5.9,
+      "score": 6.11,
       "is_alert": true
     },
     {
@@ -1847,68 +1702,6 @@
       "published_at": "2026-12-26T15:51:21+00:00",
       "summary": "",
       "raw_score": 8.674,
-      "themes": [],
-      "score": 5.9,
-      "is_alert": true
-    },
-    {
-      "id": "edc44e1e63f047d1",
-      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-      "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-22T12:36:42+00:00",
-      "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
-      "raw_score": 8.675,
-      "themes": [
-        "Inflation"
-      ],
-      "score": 5.9,
-      "is_alert": true
-    },
-    {
-      "id": "48ff49c0b776e81e",
-      "title": "Dollar heads for best year since 2015",
-      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-31T14:42:18+00:00",
-      "summary": "",
-      "raw_score": 8.674,
-      "themes": [],
-      "score": 5.9,
-      "is_alert": true
-    },
-    {
-      "id": "71aa144ba914482f",
-      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "source": "Investing.com News",
-      "published_at": "2026-12-27T03:42:15+00:00",
-      "summary": "",
-      "raw_score": 8.642,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "24ba8209f3ee5ead",
-      "title": "InvestingPro called KARD’s 47% fall while Wall Street said buy",
-      "url": "https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
-      "source": "Investing.com News",
-      "published_at": "2026-12-27T11:02:26+00:00",
-      "summary": "",
-      "raw_score": 8.642,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "adb55825db4494a1",
-      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
-      "source": "Investing.com News",
-      "published_at": "2026-12-27T22:30:09+00:00",
-      "summary": "",
-      "raw_score": 8.621,
       "themes": [],
       "score": 5.89,
       "is_alert": true
@@ -1938,86 +1731,16 @@
       "is_alert": true
     },
     {
-      "id": "7d4001f4212c3af5",
-      "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
-      "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-28T22:32:38+00:00",
-      "summary": "",
-      "raw_score": 8.621,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "5b50854400e73059",
-      "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
-      "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-29T06:30:20+00:00",
-      "summary": "",
-      "raw_score": 8.621,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "3ae43fd27d4fd820",
-      "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-29T15:42:24+00:00",
-      "summary": "",
-      "raw_score": 8.621,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "0b4706cc1135afde",
-      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
-      "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-30T04:30:20+00:00",
-      "summary": "",
-      "raw_score": 8.621,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "e26a40ef858cd746",
-      "title": "U.S. stock futures steady after Wall Street’s third straight decline",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-31T00:32:19+00:00",
-      "summary": "",
-      "raw_score": 8.642,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "e45fb6f575cfc9f8",
-      "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
-      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-31T05:12:21+00:00",
-      "summary": "",
-      "raw_score": 8.631,
-      "themes": [],
-      "score": 5.89,
-      "is_alert": true
-    },
-    {
-      "id": "401e155d6ac49f37",
-      "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
-      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
-      "source": "Investing.com Forex",
-      "published_at": "2026-12-31T09:52:09+00:00",
-      "summary": "",
-      "raw_score": 8.621,
-      "themes": [],
+      "id": "edc44e1e63f047d1",
+      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+      "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
+      "source": "NYT Business",
+      "published_at": "2026-12-22T12:36:42+00:00",
+      "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
+      "raw_score": 8.675,
+      "themes": [
+        "Inflation"
+      ],
       "score": 5.89,
       "is_alert": true
     },
@@ -2034,6 +1757,138 @@
       "is_alert": true
     },
     {
+      "id": "48ff49c0b776e81e",
+      "title": "Dollar heads for best year since 2015",
+      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T14:42:18+00:00",
+      "summary": "",
+      "raw_score": 8.674,
+      "themes": [],
+      "score": 5.89,
+      "is_alert": true
+    },
+    {
+      "id": "71aa144ba914482f",
+      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+      "source": "Investing.com News",
+      "published_at": "2026-12-27T03:42:15+00:00",
+      "summary": "",
+      "raw_score": 8.642,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "24ba8209f3ee5ead",
+      "title": "InvestingPro called KARD’s 47% fall while Wall Street said buy",
+      "url": "https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
+      "source": "Investing.com News",
+      "published_at": "2026-12-27T11:02:26+00:00",
+      "summary": "",
+      "raw_score": 8.642,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "adb55825db4494a1",
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+      "source": "Investing.com News",
+      "published_at": "2026-12-27T22:30:09+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "7d4001f4212c3af5",
+      "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-28T22:32:38+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "5b50854400e73059",
+      "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+      "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-29T06:30:20+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "3ae43fd27d4fd820",
+      "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-29T15:42:24+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "0b4706cc1135afde",
+      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-30T04:30:20+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "e26a40ef858cd746",
+      "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T00:32:19+00:00",
+      "summary": "",
+      "raw_score": 8.642,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "e45fb6f575cfc9f8",
+      "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T05:12:21+00:00",
+      "summary": "",
+      "raw_score": 8.631,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "401e155d6ac49f37",
+      "title": "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
+      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-31T09:52:09+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
       "id": "b05e6a0d1ce82c77",
       "title": "Bitcoin likely to remain subdued next year after a painful 2026",
       "url": "https://www.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-5108873",
@@ -2042,7 +1897,7 @@
       "summary": "",
       "raw_score": 8.631,
       "themes": [],
-      "score": 5.89,
+      "score": 5.88,
       "is_alert": true
     },
     {
@@ -2054,7 +1909,19 @@
       "summary": "",
       "raw_score": 8.642,
       "themes": [],
-      "score": 5.89,
+      "score": 5.88,
+      "is_alert": true
+    },
+    {
+      "id": "f36b8ca9b859e1f5",
+      "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T21:47:49+00:00",
+      "summary": "",
+      "raw_score": 8.621,
+      "themes": [],
+      "score": 5.88,
       "is_alert": true
     },
     {
@@ -2066,7 +1933,7 @@
       "summary": "",
       "raw_score": 8.61,
       "themes": [],
-      "score": 5.88,
+      "score": 5.87,
       "is_alert": true
     },
     {
@@ -2080,7 +1947,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 5.76,
+      "score": 5.75,
       "is_alert": true
     },
     {
@@ -2108,31 +1975,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 5.61,
-      "is_alert": true
-    },
-    {
-      "id": "51d5e68705f10a58",
-      "title": "European gas splits as UK contract jumps on post-holiday catch-up",
-      "url": "https://www.investing.com/news/commodities-news/european-gas-splits-as-uk-contract-jumps-on-postholiday-catchup-5105839",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-29T10:42:52+00:00",
-      "summary": "",
-      "raw_score": 7.407,
-      "themes": [],
-      "score": 5.57,
-      "is_alert": true
-    },
-    {
-      "id": "5b98f6fa4e4351a5",
-      "title": "NW Europe gasoline margins hit two-week high at $6.56/bbl",
-      "url": "https://www.investing.com/news/commodities-news/nw-europe-gasoline-margins-hit-twoweek-high-at-656bbl-93CH-5106384",
-      "source": "Investing.com Commodities",
-      "published_at": "2026-12-29T18:45:51+00:00",
-      "summary": "",
-      "raw_score": 7.417,
-      "themes": [],
-      "score": 5.57,
+      "score": 5.6,
       "is_alert": true
     },
     {
@@ -2145,6 +1988,30 @@
       "raw_score": 7.426,
       "themes": [],
       "score": 5.57,
+      "is_alert": true
+    },
+    {
+      "id": "51d5e68705f10a58",
+      "title": "European gas splits as UK contract jumps on post-holiday catch-up",
+      "url": "https://www.investing.com/news/commodities-news/european-gas-splits-as-uk-contract-jumps-on-postholiday-catchup-5105839",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-29T10:42:52+00:00",
+      "summary": "",
+      "raw_score": 7.407,
+      "themes": [],
+      "score": 5.56,
+      "is_alert": true
+    },
+    {
+      "id": "5b98f6fa4e4351a5",
+      "title": "NW Europe gasoline margins hit two-week high at $6.56/bbl",
+      "url": "https://www.investing.com/news/commodities-news/nw-europe-gasoline-margins-hit-twoweek-high-at-656bbl-93CH-5106384",
+      "source": "Investing.com Commodities",
+      "published_at": "2026-12-29T18:45:51+00:00",
+      "summary": "",
+      "raw_score": 7.417,
+      "themes": [],
+      "score": 5.56,
       "is_alert": true
     },
     {
@@ -2169,18 +2036,6 @@
       "raw_score": 7.389,
       "themes": [],
       "score": 5.56,
-      "is_alert": true
-    },
-    {
-      "id": "f518112e4e3b6d19",
-      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T10:00:54+00:00",
-      "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "raw_score": 7.212,
-      "themes": [],
-      "score": 5.52,
       "is_alert": true
     },
     {
@@ -2234,42 +2089,6 @@
       "is_alert": true
     },
     {
-      "id": "d7cedc3a41c72585",
-      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "url": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T11:12:39+00:00",
-      "summary": "",
-      "raw_score": 4.944,
-      "themes": [],
-      "score": 4.92,
-      "is_alert": false
-    },
-    {
-      "id": "f32d6a6b6fc83068",
-      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-      "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T03:52:05+00:00",
-      "summary": "",
-      "raw_score": 4.92,
-      "themes": [],
-      "score": 4.91,
-      "is_alert": false
-    },
-    {
-      "id": "49182f9f8d068771",
-      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "source": "NYT Economy",
-      "published_at": "2026-12-10T23:37:59+00:00",
-      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-      "raw_score": 4.872,
-      "themes": [],
-      "score": 4.9,
-      "is_alert": false
-    },
-    {
       "id": "3dd949693a7a2d95",
       "title": "How One Trader Tried to Ride Out the Nvidia Storm",
       "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
@@ -2278,7 +2097,7 @@
       "summary": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
       "raw_score": 3.819,
       "themes": [],
-      "score": 4.62,
+      "score": 4.63,
       "is_alert": false
     },
     {
@@ -2290,7 +2109,7 @@
       "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
       "raw_score": 3.357,
       "themes": [],
-      "score": 4.5,
+      "score": 4.51,
       "is_alert": false
     },
     {
@@ -2302,7 +2121,7 @@
       "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
       "raw_score": 3.341,
       "themes": [],
-      "score": 4.5,
+      "score": 4.51,
       "is_alert": false
     },
     {
@@ -2316,7 +2135,7 @@
       "themes": [
         "Inflation"
       ],
-      "score": 4.39,
+      "score": 4.41,
       "is_alert": false
     },
     {
@@ -2330,7 +2149,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 4.39,
+      "score": 4.41,
       "is_alert": false
     },
     {
@@ -2344,7 +2163,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 4.38,
+      "score": 4.4,
       "is_alert": false
     },
     {
@@ -2358,7 +2177,7 @@
       "themes": [
         "Sanctions"
       ],
-      "score": 4.37,
+      "score": 4.39,
       "is_alert": false
     },
     {
@@ -2372,7 +2191,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 4.37,
+      "score": 4.39,
       "is_alert": false
     },
     {
@@ -2386,7 +2205,19 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 4.37,
+      "score": 4.39,
+      "is_alert": false
+    },
+    {
+      "id": "f31a10730870598b",
+      "title": "Behind Trump’s Western Hemisphere Power Play",
+      "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "source": "NYT World",
+      "published_at": "2026-12-30T00:05:49+00:00",
+      "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
+      "raw_score": 2.834,
+      "themes": [],
+      "score": 4.38,
       "is_alert": false
     },
     {
@@ -2400,19 +2231,7 @@
       "themes": [
         "War/Conflict"
       ],
-      "score": 4.37,
-      "is_alert": false
-    },
-    {
-      "id": "f31a10730870598b",
-      "title": "Behind Trump’s Western Hemisphere Power Play",
-      "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-      "source": "NYT World",
-      "published_at": "2026-12-30T00:05:49+00:00",
-      "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
-      "raw_score": 2.834,
-      "themes": [],
-      "score": 4.36,
+      "score": 4.38,
       "is_alert": false
     },
     {
@@ -2424,487 +2243,7 @@
       "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
       "raw_score": 1.921,
       "themes": [],
-      "score": 4.12,
-      "is_alert": false
-    },
-    {
-      "id": "8fce9ffd87158a8e",
-      "title": "Pope Calls for Peace During Christmas Eve Mass",
-      "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T01:34:37+00:00",
-      "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "32fdcdaee955e6a8",
-      "title": "Japan agrees record $10 billion in US troop hosting payment",
-      "url": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T02:00:05+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "2097018db81b2135",
-      "title": "Goldman Sachs Alternatives to take control of South Korea’s TMAP Mobility in $449 million deal",
-      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T01:00:25+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "6f9ac337c3473ef7",
-      "title": "Japan’s cabinet approves record budget, raising sustainability questions",
-      "url": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T00:30:43+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "08d63348c985ef64",
-      "title": "The Priest Who Became a D.J.",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T10:00:11+00:00",
-      "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "73e905b1167184eb",
-      "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T06:48:42+00:00",
-      "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "426fd5388e92e32f",
-      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:01:28+00:00",
-      "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "629a001ee38d4966",
-      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:01:31+00:00",
-      "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "fc7ad6117370ce6b",
-      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:01:18+00:00",
-      "summary": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "7c1abdb451f373fc",
-      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-      "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T10:01:01+00:00",
-      "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "d8e93c89ae67b3f1",
-      "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:01:25+00:00",
-      "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "20f6033550f29576",
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T10:01:22+00:00",
-      "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "7dc54b7a388d566b",
-      "title": "Photos: Christmas Celebrations Around the World",
-      "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T08:48:49+00:00",
-      "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "4e5068b3b46b02e3",
-      "title": "What Nepal’s Flood Survivors Need to Rebuild",
-      "url": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-      "source": "NYT World",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "baa0bc3b93a00b23",
-      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
-      "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T10:00:48+00:00",
-      "summary": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "f483f432500188d0",
-      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T10:00:17+00:00",
-      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "6e441054fbcb5e4c",
-      "title": "Several people injured in strikes on Ukraine’s Zaporizhzhia, authorities say",
-      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T08:54:03+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "3f30493a18e444e4",
-      "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
-      "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T07:05:04+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "29b3291d96f06fa7",
-      "title": "China plans higher fiscal spending in 2027 to support economic growth",
-      "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T06:18:36+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "1a28dc84612c3dab",
-      "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
-      "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T05:38:58+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "79dfc19fb2b16d6d",
-      "title": "Why is Japan Tobacco stock rising today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T05:32:11+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "4cbbfdec82fe6299",
-      "title": "China plans to boost spending next year to prop up economy",
-      "url": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-25T04:36:17+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "67f3996bd19cba7d",
-      "title": "Why is Toyo Engineering stock surging today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T05:31:07+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "7945b524e1af2f2d",
-      "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
-      "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T05:12:22+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "61d7e6b44b3c6c31",
-      "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
-      "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T04:24:49+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "4bb5ac2c52327118",
-      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
-      "url": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T03:20:03+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "dc00031cf6666ebd",
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "source": "NYT Business",
-      "published_at": "2026-12-25T15:24:11+00:00",
-      "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "03174817b1106a12",
-      "title": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
-      "url": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T17:06:19+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "ac9846eb683d02fb",
-      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-      "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T16:36:23+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "5b1c819a38c23edd",
-      "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
-      "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T16:34:02+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "4f2c7ca272168771",
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T15:55:04+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "c84a24a85121e5ef",
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T15:30:03+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "e96a7eb3b8c79482",
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T15:10:03+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "b896594c2debbee1",
-      "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
-      "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T12:48:16+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "14668a1ddc2025e4",
-      "title": "South Korea customs says suspected AI hack leaked personal data",
-      "url": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-      "source": "Investing.com Economy",
-      "published_at": "2026-12-25T10:49:52+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "5c022ebe2c12cf2c",
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "source": "Investing.com Stock Markets",
-      "published_at": "2026-12-25T10:18:56+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "a6b31f908652f3ee",
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T21:20:03+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "8179f82bacf83bc3",
-      "title": "Coinbase says bug led to theft of small amount of corporate cash",
-      "url": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T21:16:09+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "c11b92b689e77a75",
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T20:36:17+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
-      "is_alert": false
-    },
-    {
-      "id": "0e33b12482970689",
-      "title": "Goods trade balance and retail inventories among key data due Monday",
-      "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "source": "Investing.com News",
-      "published_at": "2026-12-25T19:00:52+00:00",
-      "summary": "",
-      "raw_score": 0.0,
-      "themes": [],
-      "score": 3.62,
+      "score": 4.14,
       "is_alert": false
     },
     {
@@ -2916,7 +2255,7 @@
       "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2928,7 +2267,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2940,7 +2279,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2952,7 +2291,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2964,7 +2303,7 @@
       "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2976,7 +2315,7 @@
       "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -2988,7 +2327,7 @@
       "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3000,7 +2339,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3012,7 +2351,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3024,7 +2363,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3036,7 +2375,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3048,7 +2387,7 @@
       "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3060,7 +2399,7 @@
       "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3072,7 +2411,7 @@
       "summary": "Today, we close out the year with words of wisdom from Morning readers.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3084,7 +2423,7 @@
       "summary": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3096,7 +2435,7 @@
       "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3108,7 +2447,7 @@
       "summary": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3120,7 +2459,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3132,7 +2471,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3144,7 +2483,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3156,7 +2495,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3168,7 +2507,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3180,7 +2519,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3192,7 +2531,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3204,7 +2543,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3216,7 +2555,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3228,7 +2567,7 @@
       "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3240,7 +2579,7 @@
       "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3252,7 +2591,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3264,7 +2603,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3276,7 +2615,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3288,7 +2627,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3300,7 +2639,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3312,7 +2651,7 @@
       "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3324,7 +2663,7 @@
       "summary": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3336,7 +2675,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3348,7 +2687,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3360,7 +2699,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3372,7 +2711,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3384,7 +2723,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3396,7 +2735,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3408,7 +2747,7 @@
       "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3420,7 +2759,7 @@
       "summary": "The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3432,7 +2771,7 @@
       "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3444,7 +2783,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3456,7 +2795,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3468,7 +2807,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3480,7 +2819,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3492,7 +2831,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3504,7 +2843,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3516,7 +2855,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3528,7 +2867,7 @@
       "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3540,7 +2879,7 @@
       "summary": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3552,7 +2891,7 @@
       "summary": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3564,7 +2903,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3576,7 +2915,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3588,7 +2927,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3600,7 +2939,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3612,7 +2951,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3624,7 +2963,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3636,7 +2975,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3648,7 +2987,7 @@
       "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3660,7 +2999,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3672,7 +3011,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3684,7 +3023,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3696,7 +3035,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3708,7 +3047,7 @@
       "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3720,7 +3059,7 @@
       "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3732,7 +3071,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3744,7 +3083,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3756,7 +3095,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3768,7 +3107,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3780,7 +3119,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3792,7 +3131,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3804,7 +3143,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3816,7 +3155,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3828,7 +3167,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3840,7 +3179,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3852,7 +3191,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3864,7 +3203,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3876,7 +3215,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3888,7 +3227,7 @@
       "summary": "The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3900,7 +3239,7 @@
       "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3912,7 +3251,7 @@
       "summary": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3924,7 +3263,7 @@
       "summary": "At least one person was injured, residents and workers at the industrial complex said.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3936,7 +3275,7 @@
       "summary": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3948,7 +3287,7 @@
       "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3960,7 +3299,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3972,7 +3311,7 @@
       "summary": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3984,7 +3323,7 @@
       "summary": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -3996,7 +3335,7 @@
       "summary": "Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4008,7 +3347,7 @@
       "summary": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4020,7 +3359,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4032,7 +3371,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4044,7 +3383,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4056,7 +3395,7 @@
       "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4068,7 +3407,7 @@
       "summary": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4080,7 +3419,7 @@
       "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4092,7 +3431,7 @@
       "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4104,7 +3443,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4116,7 +3455,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4128,7 +3467,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4140,7 +3479,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4152,7 +3491,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4164,7 +3503,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4176,7 +3515,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4188,7 +3527,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4200,7 +3539,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4212,7 +3551,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4224,7 +3563,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4236,7 +3575,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4248,7 +3587,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4260,7 +3599,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4272,7 +3611,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4284,7 +3623,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4296,7 +3635,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4308,7 +3647,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4320,7 +3659,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4332,7 +3671,7 @@
       "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4344,7 +3683,7 @@
       "summary": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4356,7 +3695,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4368,7 +3707,7 @@
       "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4380,7 +3719,7 @@
       "summary": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4392,7 +3731,7 @@
       "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4404,7 +3743,7 @@
       "summary": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4416,7 +3755,7 @@
       "summary": "The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4428,7 +3767,7 @@
       "summary": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4440,7 +3779,7 @@
       "summary": "The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4452,7 +3791,7 @@
       "summary": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4464,7 +3803,7 @@
       "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4476,7 +3815,7 @@
       "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4488,7 +3827,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4500,7 +3839,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4512,7 +3851,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4524,7 +3863,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4536,7 +3875,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4548,7 +3887,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4560,7 +3899,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4572,7 +3911,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4584,7 +3923,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4596,7 +3935,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4608,7 +3947,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4620,7 +3959,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4632,7 +3971,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4644,7 +3983,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4656,7 +3995,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4668,7 +4007,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4680,7 +4019,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4692,7 +4031,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4704,7 +4043,7 @@
       "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4716,7 +4055,7 @@
       "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4728,7 +4067,7 @@
       "summary": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4740,7 +4079,7 @@
       "summary": "Two planes were especially close to the Cuban capital, according to the data.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4752,7 +4091,7 @@
       "summary": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4764,7 +4103,7 @@
       "summary": "The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4776,7 +4115,7 @@
       "summary": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4788,7 +4127,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4800,7 +4139,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4812,7 +4151,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4824,7 +4163,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4836,7 +4175,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4848,7 +4187,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4860,7 +4199,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4872,7 +4211,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4884,7 +4223,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4896,7 +4235,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4908,7 +4247,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4920,7 +4259,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4932,7 +4271,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4944,7 +4283,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4956,7 +4295,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4968,7 +4307,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4980,7 +4319,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -4992,7 +4331,7 @@
       "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5004,7 +4343,7 @@
       "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5016,7 +4355,7 @@
       "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5028,7 +4367,7 @@
       "summary": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5040,7 +4379,7 @@
       "summary": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5052,7 +4391,7 @@
       "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5064,7 +4403,7 @@
       "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5076,7 +4415,7 @@
       "summary": "More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5088,7 +4427,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5100,7 +4439,7 @@
       "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5112,7 +4451,7 @@
       "summary": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5124,7 +4463,7 @@
       "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5136,7 +4475,7 @@
       "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5148,7 +4487,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5160,7 +4499,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5172,7 +4511,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5184,7 +4523,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5196,7 +4535,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5208,7 +4547,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5220,7 +4559,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5232,7 +4571,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5244,7 +4583,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5256,7 +4595,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5268,7 +4607,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5280,7 +4619,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5292,7 +4631,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5304,7 +4643,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5316,7 +4655,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5328,7 +4667,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5340,7 +4679,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5352,7 +4691,7 @@
       "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5364,7 +4703,7 @@
       "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5376,7 +4715,7 @@
       "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5388,7 +4727,7 @@
       "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5400,7 +4739,7 @@
       "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5412,7 +4751,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5424,7 +4763,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5436,7 +4775,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5448,7 +4787,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5460,7 +4799,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5472,7 +4811,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5484,7 +4823,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5496,7 +4835,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5508,7 +4847,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5520,7 +4859,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5532,7 +4871,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5544,7 +4883,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5556,7 +4895,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5568,7 +4907,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5580,7 +4919,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5592,7 +4931,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5604,7 +4943,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5616,7 +4955,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5628,7 +4967,7 @@
       "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5640,7 +4979,7 @@
       "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5652,7 +4991,7 @@
       "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5664,7 +5003,7 @@
       "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5676,7 +5015,7 @@
       "summary": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5688,7 +5027,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5700,7 +5039,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5712,7 +5051,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5724,7 +5063,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5736,7 +5075,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5748,7 +5087,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5760,7 +5099,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5772,7 +5111,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5784,7 +5123,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5796,7 +5135,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5808,7 +5147,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5820,7 +5159,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5832,7 +5171,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5844,7 +5183,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5856,7 +5195,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5868,7 +5207,7 @@
       "summary": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5880,7 +5219,7 @@
       "summary": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5892,7 +5231,7 @@
       "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5904,7 +5243,7 @@
       "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5916,7 +5255,7 @@
       "summary": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5928,7 +5267,7 @@
       "summary": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5940,7 +5279,7 @@
       "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5952,7 +5291,7 @@
       "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5964,7 +5303,7 @@
       "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5976,7 +5315,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -5988,7 +5327,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6000,7 +5339,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6012,7 +5351,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6024,7 +5363,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6036,7 +5375,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6048,7 +5387,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6060,7 +5399,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6072,7 +5411,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6084,7 +5423,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6096,7 +5435,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6108,7 +5447,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6120,7 +5459,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6132,7 +5471,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6144,7 +5483,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6156,7 +5495,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6168,7 +5507,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6180,7 +5519,7 @@
       "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6192,7 +5531,7 @@
       "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6204,7 +5543,7 @@
       "summary": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6216,7 +5555,7 @@
       "summary": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6228,7 +5567,7 @@
       "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6240,7 +5579,7 @@
       "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6252,7 +5591,7 @@
       "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6264,7 +5603,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6276,7 +5615,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6288,7 +5627,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6300,7 +5639,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6312,7 +5651,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6324,7 +5663,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6336,7 +5675,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6348,7 +5687,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6360,7 +5699,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6372,7 +5711,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6384,7 +5723,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6396,7 +5735,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6408,7 +5747,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6420,7 +5759,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6432,7 +5771,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6444,7 +5783,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6456,7 +5795,7 @@
       "summary": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6468,7 +5807,7 @@
       "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6480,7 +5819,7 @@
       "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6492,7 +5831,7 @@
       "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6504,7 +5843,7 @@
       "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6516,7 +5855,7 @@
       "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6528,7 +5867,7 @@
       "summary": "This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6540,7 +5879,7 @@
       "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6552,7 +5891,7 @@
       "summary": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6564,7 +5903,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6576,7 +5915,7 @@
       "summary": "Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6588,7 +5927,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6600,7 +5939,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6612,7 +5951,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6624,7 +5963,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6636,7 +5975,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6648,7 +5987,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6660,7 +5999,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6672,7 +6011,7 @@
       "summary": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6684,7 +6023,7 @@
       "summary": "In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6696,7 +6035,7 @@
       "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6708,7 +6047,7 @@
       "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6720,7 +6059,7 @@
       "summary": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6732,7 +6071,7 @@
       "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6744,7 +6083,7 @@
       "summary": "Entering the final trading day, the S&amp;P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6756,7 +6095,7 @@
       "summary": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6768,7 +6107,7 @@
       "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6780,7 +6119,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6792,7 +6131,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6804,7 +6143,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6816,7 +6155,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6828,7 +6167,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6840,7 +6179,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6852,7 +6191,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6864,7 +6203,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6876,7 +6215,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6888,7 +6227,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6900,7 +6239,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6912,7 +6251,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6924,7 +6263,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6936,7 +6275,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6948,7 +6287,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6960,7 +6299,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6972,7 +6311,7 @@
       "summary": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6984,7 +6323,7 @@
       "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -6996,7 +6335,7 @@
       "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7008,7 +6347,7 @@
       "summary": "See how people across the globe ushered in the new year.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7020,7 +6359,7 @@
       "summary": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7032,7 +6371,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7044,7 +6383,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7056,7 +6395,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7068,7 +6407,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7080,7 +6419,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7092,7 +6431,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7104,7 +6443,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7116,7 +6455,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7128,7 +6467,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7140,7 +6479,7 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
       "is_alert": false
     },
     {
@@ -7152,7 +6491,223 @@
       "summary": "",
       "raw_score": 0.0,
       "themes": [],
-      "score": 3.62,
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "027b5955ba979a53",
+      "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+      "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+      "source": "NYT World",
+      "published_at": "2026-12-31T23:33:45+00:00",
+      "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "22d67b639bd8563a",
+      "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+      "source": "NYT World",
+      "published_at": "2026-12-31T21:10:22+00:00",
+      "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "33e13e48ca7acdd0",
+      "title": "South Korea trade surplus hits record high in Dec on strong exports",
+      "url": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
+      "source": "Investing.com News",
+      "published_at": "2027-01-01T00:09:49+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "d2c9fc0f1cbfb672",
+      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+      "url": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
+      "source": "Investing.com News",
+      "published_at": "2027-01-01T00:06:22+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "85c08879c1f2581f",
+      "title": "MedX Health proposes C$6.35M convertible note private placement",
+      "url": "https://www.investing.com/news/company-news/medx-health-proposes-c635m-convertible-note-private-placement-93CH-5109579",
+      "source": "Investing.com News",
+      "published_at": "2027-01-01T00:04:40+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "52d6277ed1b1d0cb",
+      "title": "Aon announces executive assignment changes and compensation updates",
+      "url": "https://www.investing.com/news/sec-filings/aon-announces-executive-assignment-changes-and-compensation-updates-93CH-5109570",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:59:10+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "32040d33d55d6c9a",
+      "title": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
+      "url": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:55:03+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "c13e0c73d69c4e5c",
+      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
+      "url": "https://www.investing.com/news/economy-news/norfolk-southern-reaches-165-million-settlements-tied-to-2023-ohio-train-derailment-5109565",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:54:15+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "f95e7bf8364d7dbd",
+      "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
+      "url": "https://www.investing.com/news/sec-filings/atlantic-american-extends-deadline-for-financial-statement-delivery-under-credit-agreement-93CH-5109568",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:51:14+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "a13eae276eb0c8ed",
+      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
+      "url": "https://www.investing.com/news/sec-filings/endra-life-sciences-amends-merger-agreement-extends-closing-deadline-93CH-5109564",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:46:49+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "358f533ab568fffd",
+      "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-669831-in-company-stock-93CH-5109563",
+      "source": "Investing.com News",
+      "published_at": "2026-12-31T23:46:15+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "28dfb366050c6cf4",
+      "title": "Jobs data could provide early 2027 jolt for US stocks",
+      "url": "https://www.investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T22:00:20+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "ab01a338f081c0bc",
+      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+      "url": "https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068",
+      "source": "Investing.com Economy",
+      "published_at": "2026-12-31T21:42:16+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "f6840cb0534a0a89",
+      "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
+      "url": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
+      "source": "Investing.com Forex",
+      "published_at": "2026-12-31T22:57:37+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "83bbaadd2a9e5bb1",
+      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T23:39:26+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "55e53570df5b9189",
+      "title": "New York sued over children’s online safety law",
+      "url": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T22:36:21+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "82a5ae31009b9e2b",
+      "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "url": "https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T21:36:19+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
+      "is_alert": false
+    },
+    {
+      "id": "5fe503db4f79e132",
+      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+      "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+      "source": "Investing.com Stock Markets",
+      "published_at": "2026-12-31T21:30:31+00:00",
+      "summary": "",
+      "raw_score": 0.0,
+      "themes": [],
+      "score": 3.64,
       "is_alert": false
     }
   ]
